@@ -1,0 +1,11 @@
+<svg viewBox="0 0 320 230" aria-hidden="true" focusable="false">
+  <path d="M6 12l76-6 78 7 78-7 76 8-5 70 5 66-4 72-74-5-78 7-76-6-76 4 4-70-6-68z" fill="#DDBF86"/>
+  <path d="M8 62q50 4 82-4 20-12 44-12 26 2 46 12 40 10 70 0 30-6 62 4l2-48-76-8-78 7-78-7-76 6z" fill="#8FA695" opacity=".65"/>
+  <path d="M8 62q50 4 82-4 20-12 44-12 26 2 46 12 40 10 70 0 30-6 62 4" fill="none" stroke="#5B4630" stroke-width="2"/>
+  <path d="M112 50q16 32 24 52M162 52q-14 30-26 50 4 26-6 48t10 70" fill="none" stroke="#4F7A78" stroke-width="4" stroke-linecap="round"/>
+  <path d="M204 66q4 40 34 74t42 78" fill="none" stroke="#5B4630" stroke-width="2" stroke-dasharray="2 6" stroke-linecap="round"/>
+  <path d="M128 96l16 14M144 96l-16 14" stroke="#A3322B" stroke-width="4.500" stroke-linecap="round"/>
+  <text x="154" y="112" font-family="Literata, serif" font-size="18" font-style="italic" fill="#3B2618">Cairo</text>
+  <g transform="translate(52 160)" fill="none" stroke="#5B4630" stroke-width="1.500"><circle r="24"/><path d="M0-32L6-6 32 0 6 6 0 32-6 6-32 0-6-6z" fill="#5B4630" opacity=".8"/></g>
+  <path d="M82 6l-2 212M160 13l-4 211M238 6l-4 211M9 115l302 0" stroke="#8A6A3C" stroke-width="1.500" opacity=".45"/>
+</svg>

@@ -1,0 +1,22 @@
+---
+layout: writing
+title: Writing
+description: Essays by Muhammad Saeed in Arabic and English.
+---
+{%- if site.data.profile.writing_url != "" %}
+<meta http-equiv="refresh" content="0; url={{ site.data.profile.writing_url }}">
+<h1>Writing</h1>
+<p><a href="{{ site.data.profile.writing_url }}">Read my writing</a></p>
+{%- else %}
+<h1>Writing</h1>
+<p>Essays in Arabic and English on history, sociology and Islamic philosophy.</p>
+{%- if site.posts.size == 0 %}
+<p>First essay coming soon.</p>
+{%- else %}
+<ul>
+  {%- for post in site.posts %}
+  <li lang="{{ post.lang }}" dir="{% if post.lang == 'ar' %}rtl{% else %}ltr{% endif %}"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+  {%- endfor %}
+</ul>
+{%- endif %}
+{%- endif %}

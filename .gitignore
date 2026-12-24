@@ -1,0 +1,10 @@
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+
+# Kept on this machine only
+_drafts/
+implementation-plan.md
+notes.md
+progress.md

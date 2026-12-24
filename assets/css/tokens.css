@@ -1,0 +1,48 @@
+:root {
+  /* Materials */
+  --walnut: #3B2618;
+  --walnut-deep: #22150D;
+  --paper: #F3E9D2;
+  --ink: #2A211B;
+  --ink-soft: #66574A;
+  --amber: #E0A048;
+  --stamp: #A3322B;
+  --phosphor: #7FD99A;
+
+  /* Type */
+  --font-text: "Literata", "Amiri", Georgia, serif;
+  --font-arabic: "Amiri", "Literata", "Times New Roman", serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+  --size-small: 0.875rem;
+  --size-body: 1.125rem;
+  --size-h2: 1.5rem;
+  --size-h1: clamp(2.25rem, 1.6rem + 2.8vw, 3.75rem);
+  --measure: 68ch;
+
+  /* Spacing, on a 4px base */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+
+  /* Motion */
+  --quick: 150ms ease-out;
+}
+
+/* Components use only these names, so a new theme changes this block alone. */
+.surface-desk {
+  --surface: var(--walnut);
+  --text: var(--paper);
+  --text-soft: #CDBB9D;
+  --accent: var(--amber);
+}
+.surface-paper {
+  --surface: var(--paper);
+  --text: var(--ink);
+  --text-soft: var(--ink-soft);
+  --accent: var(--stamp);
+}

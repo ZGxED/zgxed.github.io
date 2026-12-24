@@ -1,0 +1,5 @@
+{%- if site.data.profile.cv != "" -%}
+<a class="cv" href="{{ site.data.profile.cv | relative_url }}" download>Download CV</a>
+{%- elsif site.launched != true -%}
+<span class="cv pending">CV pending</span>
+{%- endif -%}

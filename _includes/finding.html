@@ -1,0 +1,13 @@
+<article class="finding">
+  {% include media.html p=include.p %}
+  <p class="finding-id">{{ include.p.id }}</p>
+  <h3>{{ include.p.title }}</h3>
+  <p>{{ include.p.summary }}</p>
+  {%- if include.p.learned != "" %}
+  <p><strong>What I learned:</strong> {{ include.p.learned }}</p>
+  {%- endif %}
+  <p class="finding-foot">
+    {%- if include.p.url != "" -%}<a href="{{ include.p.url }}">Open {{ include.p.title }}</a>{%- elsif site.launched != true -%}<span class="pending">link pending</span>{%- endif %}
+    <span class="tags">{{ include.p.tags | join: ", " }}</span>
+  </p>
+</article>

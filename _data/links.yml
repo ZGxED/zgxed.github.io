@@ -1,0 +1,8 @@
+# show_on lists the pages allowed to display a link: hub, report. [] hides it.
+# An empty url shows as "link pending", and disappears once the site is launched.
+- { id: github,    label: GitHub,    url: "https://github.com/ZGxED", show_on: [hub, report] }
+- { id: linkedin,  label: LinkedIn,  url: "https://www.linkedin.com/in/mohamed-saeed-b74302287", show_on: [hub, report] }
+- { id: instagram, label: Instagram, url: "", show_on: [hub] }
+- { id: youtube,   label: YouTube,   url: "https://www.youtube.com/@zgXed", show_on: [hub, report] }
+- { id: email,     label: Email,     url: "", show_on: [report] }
+- { id: discord,   label: Discord,   url: "", show_on: [] }

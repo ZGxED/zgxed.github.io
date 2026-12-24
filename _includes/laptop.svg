@@ -1,0 +1,19 @@
+<svg viewBox="0 0 480 430" aria-hidden="true" focusable="false">
+  <defs><linearGradient id="lp-b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8B8880"/><stop offset="1" stop-color="#5C5953"/></linearGradient>
+  <radialGradient id="lp-s" cx=".5" cy=".5" r=".75"><stop stop-color="#15291D"/><stop offset="1" stop-color="#0A130E"/></radialGradient></defs>
+  <path d="M34 8h412q10 0 11 10l9 196H14L23 18Q24 8 34 8z" fill="#2B2926"/>
+  <path d="M42 22h396l8 178H34z" fill="url(#lp-s)"/>
+  <g font-family="IBM Plex Mono, monospace" font-size="17" fill="#7FD99A">
+    <text x="58" y="58">$ zgx --target "Muhammad Saeed"</text>
+    <text x="58" y="88" opacity=".75">[+] recon</text>
+    <text x="58" y="114" opacity=".75">[+] projects</text>
+    <text x="58" y="140" opacity=".75">[+] credentials</text>
+    <text x="58" y="172">&gt; press enter</text><rect class="caret" x="196" y="158" width="10" height="18"/>
+  </g>
+  <rect x="60" y="212" width="360" height="9" fill="#1E1C1A"/>
+  <path d="M14 220h452l10 188q0 14-14 14H18q-14 0-14-14z" fill="url(#lp-b)"/>
+  <path d="M42 234h396l6 98H36z" fill="#34312D"/>
+  <g stroke="#191715" stroke-width="20" stroke-dasharray="27 5"><path d="M47 248h386"/><path d="M45 271h390"/><path d="M43 294h394"/><path d="M41 317h88M333 317h106"/></g>
+  <path d="M133 317h196" stroke="#191715" stroke-width="20"/>
+  <rect x="166" y="346" width="148" height="62" rx="6" fill="#6C6962" stroke="#4B4843"/>
+</svg>

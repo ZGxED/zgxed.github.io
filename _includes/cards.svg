@@ -1,0 +1,6 @@
+<svg viewBox="0 0 280 210" aria-hidden="true" focusable="false">
+  <g transform="rotate(-9 90 110)"><rect x="18" y="34" width="130" height="150" fill="#EFE6D2"/><rect x="28" y="44" width="110" height="104" fill="#31465A"/><path d="M28 148l34-52 22 26 18-20 36 46z" fill="#1C2933"/><circle cx="112" cy="68" r="9" fill="#F3E9D2"/></g>
+  <g transform="rotate(7 190 100)"><rect x="130" y="22" width="130" height="150" fill="#F7F0E0"/><rect x="140" y="32" width="110" height="104" fill="#D98E4A"/><circle cx="195" cy="104" r="25" fill="#F6D79A"/><path d="M140 108q28-12 56 0t54-2v30H140z" fill="#7A3E26"/></g>
+  <g transform="rotate(-3 150 160)"><rect x="92" y="126" width="96" height="72" fill="#E9C867"/><path d="M106 148h66M106 162h56M106 176h62" stroke="#6E5520" stroke-width="3" stroke-linecap="round"/></g>
+  <circle cx="84" cy="34" r="8" fill="#A3322B"/><circle cx="82" cy="32" r="2.500" fill="#E39A8F"/><circle cx="200" cy="28" r="8" fill="#A3322B"/><circle cx="198" cy="26" r="2.500" fill="#E39A8F"/>
+</svg>

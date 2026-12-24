@@ -1,0 +1,50 @@
+---
+layout: hub
+---
+<section class="desk" aria-labelledby="name">
+  <div class="name">
+    <h1 id="name">Muhammad Saeed</h1>
+    {%- if site.data.profile.slogan %}
+    <p class="slogan">{{ site.data.profile.slogan }}</p>
+    {%- endif %}
+    <p>This is my desk. Pick something up.</p>
+  </div>
+  {%- if site.data.profile.photo != "" %}
+  <div class="me"><img src="{{ site.data.profile.photo | relative_url }}" alt="Muhammad smiling, at night on a terrace" width="480" height="600"></div>
+  {%- endif %}
+  <nav class="note findme surface-paper" aria-labelledby="links-title">
+    <h2 id="links-title">Find me</h2>
+    <ul>
+      {%- include links.html page="hub" %}
+    </ul>
+    <ul class="pages">
+      <li><a href="{{ '/zgxed/' | relative_url }}">ZGxED, my security work</a></li>
+      <li><a href="{% include writing-url.html %}">My writing</a></li>
+      <li><a href="{{ '/projects/' | relative_url }}">My projects</a></li>
+    </ul>
+  </nav>
+  <a class="thing laptop" href="{{ '/zgxed/' | relative_url }}">{% include laptop.svg %}<span class="tag">ZGxED, my security work</span></a>
+  <a class="thing notebook" href="{% include writing-url.html %}">{% include notebook.svg %}<span class="tag">My writing</span></a>
+  <a class="thing map" href="{{ '/projects/' | relative_url }}">{% include map.svg %}<span class="tag">My projects</span></a>
+  <a class="thing cards" href="#board">{% include cards.svg %}<span class="tag">Vision board</span></a>
+  <div class="cup">{% include cup.svg %}</div>
+</section>
+
+<section id="board" class="board" aria-labelledby="board-title" tabindex="-1">
+  <h2 id="board-title">Vision board</h2>
+  <ul>
+    {%- assign listed = site.data.vision | map: "photo" | join: "|" %}
+    {%- for pin in site.data.vision %}
+    {%- if pin.photo %}
+    <li class="pin"><img src="{{ '/assets/img/board/' | append: pin.photo | relative_url }}" alt="{{ pin.alt | escape }}" loading="lazy"></li>
+    {%- else %}
+    <li class="pin ayah" lang="ar" dir="rtl"><p>﴿{{ pin.ayah }}﴾</p><cite>{{ pin.ref }}</cite></li>
+    {%- endif %}
+    {%- endfor %}
+    {%- for f in site.static_files %}
+    {%- if f.path contains "/assets/img/board/" and f.extname != ".txt" %}{% unless listed contains f.name %}
+    <li class="pin"><img src="{{ f.path | relative_url }}" alt="" loading="lazy"></li>
+    {%- endunless %}{% endif %}
+    {%- endfor %}
+  </ul>
+</section>

@@ -1,0 +1,6 @@
+<svg viewBox="0 0 180 160" aria-hidden="true" focusable="false">
+  <circle cx="80" cy="80" r="74" fill="#D9CDB4"/><circle cx="80" cy="80" r="66" fill="#EDE3CE"/><circle cx="80" cy="80" r="50" fill="#CDBFA3"/>
+  <path d="M120 66h36q12 0 12 14t-12 14h-36" fill="none" stroke="#F6EEDD" stroke-width="11"/>
+  <circle cx="80" cy="80" r="47" fill="#F6EEDD"/><circle cx="80" cy="80" r="39" fill="#3A1D0E"/>
+  <path d="M52 70a30 30 0 0 1 26-21" fill="none" stroke="#8A5730" stroke-width="5" stroke-linecap="round"/><circle cx="80" cy="80" r="37" fill="none" stroke="#6B3C1D" stroke-width="2.500"/>
+</svg>

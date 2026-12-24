@@ -1,0 +1,10 @@
+# The folders on the report. To add one:
+#   1. add a block here
+#   2. copy zgxed/security.html, rename it to <id>.html, change its 4 header lines
+# A folder stays hidden until projects.yml has something in it.
+- id: security
+  title: Security projects
+  about: Research, coursework and tools.
+- id: teaching
+  title: Videos and teaching
+  about: Things I made so other people can learn.

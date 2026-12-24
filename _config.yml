@@ -1,0 +1,32 @@
+title: Muhammad Saeed
+tagline: My desk
+description: The personal site of Muhammad Saeed, a security student, reader and writer in Cairo.
+url: https://zgxed.github.io
+baseurl: ""
+lang: en
+theme: null # no default GitHub theme
+author:
+  name: Muhammad Saeed
+
+# While false, every page asks search engines not to list it.
+launched: true
+
+permalink: /writing/:title/
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post, lang: en }
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - dev/
+  - serve
+  - README.md
+  - implementation-plan.md
+  - notes.md
+  - progress.md

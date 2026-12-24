@@ -1,0 +1,13 @@
+---
+layout: base
+section: writing
+surface: paper
+---
+<main id="main" class="notebook">
+  <p class="back"><a href="{{ '/writing/' | relative_url }}">{% if page.lang == 'ar' %}كل المقالات{% else %}All essays{% endif %}</a></p>
+  <article>
+    <h1>{{ page.title }}</h1>
+    <p class="meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time></p>
+    {{ content }}
+  </article>
+</main>

@@ -1,0 +1,22 @@
+---
+layout: hub
+title: My projects
+description: Things Muhammad Saeed makes outside of security.
+---
+<p class="back"><a href="{{ '/' | relative_url }}">Back to the desk</a></p>
+<h1>My projects</h1>
+<p>Things I make outside of security.</p>
+<div class="works">
+  {%- for p in site.data.muhammad %}
+  <article class="work surface-paper">
+    {% include media.html p=p %}
+    <h2>{{ p.title }}</h2>
+    <p>{{ p.summary }}</p>
+    {%- if p.url != "" %}
+    <p><a href="{{ p.url }}">Open {{ p.title }}</a></p>
+    {%- elsif site.launched != true %}
+    <p><span class="pending">link pending</span></p>
+    {%- endif %}
+  </article>
+  {%- endfor %}
+</div>

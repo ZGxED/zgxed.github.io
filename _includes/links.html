@@ -1,0 +1,3 @@
+{%- for link in site.data.links %}{% if link.show_on contains include.page %}{% if link.url != "" or site.launched != true %}
+<li>{% include link.html link=link %}</li>
+{%- endif %}{% endif %}{% endfor %}

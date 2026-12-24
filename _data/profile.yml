@@ -1,0 +1,8 @@
+# Put files in assets/ and write their path here, e.g. /assets/cv.pdf
+cv: ""
+photo: /assets/img/muhammad.webp
+# Shown under your name on the desk
+slogan: TheCivilizedTownBoy
+# Where you write, e.g. https://yourname.substack.com
+# Once set, the journal on the desk and /writing/ both go there.
+writing_url: ""

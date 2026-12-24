@@ -1,0 +1,52 @@
+# folder:   which folder it goes in (an id from folders.yml)
+# featured: true also puts it on the front of the report. Keep it to two.
+# learned:  optional, hidden while empty
+# image:    a file in assets/img/projects/, with alt describing it
+# whole:    true shows the full image instead of filling the frame (for charts)
+# video:    a YouTube video id, the part after watch?v=  ("pending" until you have it)
+- id: ZGX-01
+  title: CL-CPPA-VANETs
+  folder: security
+  featured: true
+  image: cl-cppa-vanets.webp
+  whole: true
+  alt: Chart of how the verifier decides on honest, forged, replayed and other messages
+  tags: [cryptography, privacy, vehicle networks]
+  summary: A university project on certificateless authentication for vehicle networks (VANETs), designed to preserve privacy conditionally.
+  learned: ""
+  url: https://github.com/ZGxED/CL-CPPA-VANETs
+- id: ZGX-02
+  title: Spam-Evasion
+  folder: security
+  image: spam-evasion.webp
+  alt: The demo comparing one message as original, attacked and defended
+  tags: [machine learning, adversarial]
+  summary: A team project on spam detection built to hold up when the sender is actively trying to evade it.
+  learned: ""
+  url: ""
+- id: ZGX-03
+  title: SQL injection from scratch
+  folder: teaching
+  featured: true
+  video: uOyr9eB0hWM
+  tags: [web, YouTube, Arabic]
+  summary: The first video on my YouTube channel. One hour in Arabic on the theory of SQL injection, explained through my own nine-step methodology.
+  learned: ""
+  url: https://www.youtube.com/watch?v=uOyr9eB0hWM
+- id: ZGX-05
+  title: Cybersecurity roadmap from zero
+  folder: teaching
+  video: 9Cky6AnX5GU
+  tags: [careers, YouTube, Arabic]
+  summary: A 55-minute video in Arabic on how to start learning cybersecurity from scratch, with a full roadmap for 2026.
+  learned: ""
+  url: https://www.youtube.com/watch?v=9Cky6AnX5GU
+- id: ZGX-04
+  title: Software Security revision page
+  folder: teaching
+  image: software-security.webp
+  alt: The start screen of the Attack Surface revision page
+  tags: [web, interactive]
+  summary: An interactive map of the full client, server and DBMS architecture, made for revision.
+  learned: ""
+  url: ""

@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+# Preview the site at http://localhost:4000. Stop with Ctrl+C.
+# Any arguments replace the default Jekyll command, e.g. ./serve build
+set -euo pipefail
+cd "$(dirname "$0")"
+docker build -q -t zgxed-site -f dev/Dockerfile . >/dev/null
+tty=(); [ -t 0 ] && tty=(-it)
+if [ $# -eq 0 ]; then
+  echo "Open http://localhost:4000"
+  set -- serve --host 0.0.0.0 --drafts
+fi
+exec docker run --rm "${tty[@]}" --init -u "$(id -u):$(id -g)" \
+  -v "$PWD:/site" -p 127.0.0.1:4000:4000 zgxed-site bundle exec jekyll "$@"

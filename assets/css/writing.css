@@ -1,0 +1,10 @@
+/* Notebook page: one margin rule, on the side the script starts from. */
+.notebook { max-width: 46rem; margin: 0 auto; padding: var(--space-12) var(--space-6); }
+.meta { color: var(--text-soft); font-size: var(--size-small); }
+@media (min-width: 48rem) {
+  .notebook {
+    min-height: 100vh;
+    padding-inline: var(--space-12) var(--space-6);
+    border-inline-start: 1px solid rgb(163 50 43 / 0.45);
+  }
+}

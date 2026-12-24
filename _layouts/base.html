@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+{%- assign lang = page.lang | default: site.lang %}
+<html lang="{{ lang }}" dir="{% if lang == 'ar' %}rtl{% else %}ltr{% endif %}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {%- unless site.launched %}
+  <meta name="robots" content="noindex">
+  {%- endunless %}
+  <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="preload" href="{{ '/assets/fonts/literata-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  {%- if lang == 'ar' %}
+  <link rel="preload" href="{{ '/assets/fonts/amiri-arabic-400.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  {%- endif %}
+  {%- assign sheets = "fonts,tokens,base" | split: "," %}
+  {%- for sheet in sheets %}
+  <link rel="stylesheet" href="{{ '/assets/css/' | append: sheet | append: '.css' | relative_url }}">
+  {%- endfor %}
+  {%- if layout.section %}
+  <link rel="stylesheet" href="{{ '/assets/css/' | append: layout.section | append: '.css' | relative_url }}">
+  {%- endif %}
+  {%- if layout.intro %}
+  <link rel="stylesheet" href="{{ '/assets/css/intro.css' | relative_url }}">
+  {% include intro-head.html %}
+  {%- endif %}
+  {% seo %}
+  {% feed_meta %}
+</head>
+<body class="surface-{{ layout.surface | default: 'desk' }}">
+  <a class="skip-link" href="#main">{% if lang == 'ar' %}انتقل إلى المحتوى{% else %}Skip to content{% endif %}</a>
+  {{ content }}
+</body>
+</html>

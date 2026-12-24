@@ -1,0 +1,7 @@
+{%- if include.p.video == "pending" -%}
+{%- unless site.launched %}<div class="media media-empty">Video pending</div>{% endunless -%}
+{%- elsif include.p.video -%}
+<a class="media media-video" href="https://www.youtube.com/watch?v={{ include.p.video }}" data-video="{{ include.p.video }}" aria-label="Play video: {{ include.p.title | escape }}"><img src="https://i.ytimg.com/vi/{{ include.p.video }}/hqdefault.jpg" alt="" loading="lazy"></a>
+{%- elsif include.p.image -%}
+<img class="media{% if include.p.whole %} whole{% endif %}" src="{{ '/assets/img/projects/' | append: include.p.image | relative_url }}" alt="{{ include.p.alt | escape }}" loading="lazy">
+{%- endif -%}

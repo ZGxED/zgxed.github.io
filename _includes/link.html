@@ -1,0 +1,5 @@
+{%- if include.link.url and include.link.url != "" -%}
+<a href="{{ include.link.url }}">{{ include.link.label }}</a>
+{%- else -%}
+{{ include.link.label }} <span class="pending">link pending</span>
+{%- endif -%}

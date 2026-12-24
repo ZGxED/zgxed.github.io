@@ -1,0 +1,40 @@
+/* Total 2.4s: lines 0 to 1.25s, glitch 1.25 to 1.45s, paper 1.45 to 2.4s. */
+.intro { display: none; }
+.zgxing { overflow: hidden; }
+.zgxing .intro { display: grid; place-items: center; position: fixed; inset: 0; z-index: 5; padding: var(--space-4); }
+.intro-laptop { width: min(100%, 40rem); animation: leave 0.5s 1.6s ease-in forwards; }
+.intro-screen {
+  padding: var(--space-6) var(--space-4); min-height: 17rem;
+  background: radial-gradient(circle at 50% 50%, #15291D, #0A130E); color: var(--phosphor);
+  border: 12px solid #2B2926; border-radius: 12px 12px 0 0;
+  box-shadow: 0 0 70px rgb(127 217 154 / 0.22);
+  font: 400 clamp(0.7rem, 3.1vw, 1.0625rem) / 1.75 var(--font-mono);
+  animation: glitch 0.2s 1.25s steps(1) 1;
+}
+.intro-screen p { margin: 0; white-space: pre; opacity: 0; animation: print 1ms forwards; }
+.intro-screen .cmd { overflow: hidden; width: 0; animation: print 1ms forwards, type 0.35s steps(31) forwards; }
+.intro-screen p:nth-child(2) { animation-delay: 0.45s; }
+.intro-screen p:nth-child(3) { animation-delay: 0.58s; }
+.intro-screen p:nth-child(4) { animation-delay: 0.71s; }
+.intro-screen p:nth-child(5) { animation-delay: 0.84s; }
+.intro-screen p:nth-child(6) { animation-delay: 0.99s; }
+.intro-screen p:nth-child(7) { animation-delay: 1.12s; }
+.intro-screen .hit { color: var(--amber); font-weight: 600; }
+.intro-keys { height: 2.25rem; margin-inline: -0.75rem; background: linear-gradient(#8B8880, #5C5953); border-radius: 2px 2px 14px 14px; box-shadow: 6px 14px 24px rgb(12 5 1 / 0.6); }
+.intro-skip {
+  position: absolute; right: var(--space-4); bottom: var(--space-6); z-index: 1;
+  min-height: 2.75rem; padding: var(--space-2) var(--space-4);
+  font: 400 1rem var(--font-text); color: var(--ink); background: var(--paper); border: 0; cursor: pointer;
+}
+.zgxing .sheet { transform-origin: 50% 0; position: relative; z-index: 6; animation: arrive 0.95s 1.45s cubic-bezier(0.16, 0.9, 0.3, 1) both; }
+.zgxing .report-bar { visibility: hidden; }
+
+@keyframes print { to { opacity: 1; } }
+@keyframes type { to { width: 31ch; } }
+@keyframes leave { to { transform: translateY(-12vh); opacity: 0; } }
+@keyframes glitch {
+  0% { transform: translateX(-7px) skewX(-3deg); text-shadow: 4px 0 var(--stamp), -4px 0 #5AA6C8; }
+  35% { transform: translateX(6px); clip-path: inset(0 0 38% 0); text-shadow: -5px 0 var(--stamp), 5px 0 #5AA6C8; }
+  70% { transform: translateX(-3px) skewX(2deg); clip-path: inset(22% 0 0 0); text-shadow: 3px 0 var(--stamp); }
+}
+@keyframes arrive { from { transform: translateY(105vh) rotate(-7deg); } to { transform: none; } }

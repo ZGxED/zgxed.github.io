@@ -1,0 +1,20 @@
+<script>
+  // Decides before first paint whether the intro plays. CSS runs the sequence;
+  // this only starts, skips and cleans up. Without it, the report simply shows.
+  (function () {
+    var root = document.documentElement, q = new URLSearchParams(location.search), seen = false;
+    try { seen = sessionStorage.getItem('zgxed') === '1'; sessionStorage.setItem('zgxed', '1'); } catch (e) {}
+    if (q.has('skip') || location.hash || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    if (seen && !q.has('replay')) return;
+    var events = ['click', 'keydown'];
+    function finish(e) {
+      if (e && e.key === ' ') e.preventDefault();
+      root.classList.remove('zgxing');
+      events.forEach(function (n) { removeEventListener(n, finish, true); });
+    }
+    root.classList.add('zgxing');
+    events.forEach(function (n) { addEventListener(n, finish, true); });
+    addEventListener('animationend', function (e) { if (e.animationName === 'arrive') finish(); });
+    setTimeout(finish, 4000); // safety net if the animation never runs
+  })();
+</script>
