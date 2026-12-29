@@ -33,6 +33,10 @@ main h3 { font-size: 1.25rem; margin-bottom: var(--space-2); }
 .subject > div { display: grid; grid-template-columns: 7.5rem 1fr; column-gap: var(--space-4); padding-block: var(--space-2); border-bottom: 1px solid #CDBB9D; }
 .subject dt { grid-row: 1 / span 9; font-family: var(--font-mono); font-size: var(--size-small); line-height: 1.8rem; color: var(--ink-soft); }
 .subject dd { grid-column: 2; margin: 0; }
+.skills + h3 { margin-top: var(--space-8); }
+.skills dt { font: 600 1rem/1.8rem var(--font-text); color: var(--ink); }
+@media (max-width: 39.99rem) { .skills > div { grid-template-columns: 1fr; } .skills dt, .skills dd { grid-row: auto; grid-column: 1; } }
+@media (min-width: 40rem) { .skills > div { grid-template-columns: 13rem 1fr; } }
 .redacted { background: var(--ink); color: var(--ink); padding-inline: var(--space-6); user-select: none; }
 
 .finding { padding-block: var(--space-6); border-bottom: 1px solid #CDBB9D; }
@@ -94,7 +98,7 @@ main h2::before { content: counter(section) "."; font: 400 0.8em var(--font-mono
 .tabs a[aria-current] { background: #DDB971; border-color: #DDB971; font-weight: 600; }
 
 @media (min-width: 40rem) {
-  .folders { grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); }
+  .folders { grid-template-columns: 1fr 1fr; }
   .steps { display: grid; grid-auto-flow: column; grid-template-rows: repeat(3, auto); grid-template-columns: repeat(3, 1fr); max-width: none; gap: 0 var(--space-4); }
   .steps li:nth-child(3n)::after { display: none; }
 }

@@ -1,5 +1,5 @@
 # Put files in assets/ and write their path here, e.g. /assets/cv.pdf
-cv: ""
+cv: /assets/cv/Mohamed-Saeed-CV.pdf
 photo: /assets/img/muhammad.webp
 # Shown under your name on the desk
 slogan: TheCivilizedTownBoy

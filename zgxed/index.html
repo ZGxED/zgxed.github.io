@@ -7,9 +7,12 @@ description: The offensive security portfolio of Muhammad Saeed (ZGxED), written
   <div class="summary">
     <div>
       <h1>Muhammad Saeed</h1>
-      <p class="lead">Security student in Cairo with about three years in offensive security, mostly web pentesting. eWPTX certified, with eMAPT in progress. Looking for an internship or a junior pentesting role.</p>
+      <p class="lead">Security student in Cairo with about three years in offensive security, mostly web pentesting. eWPTX certified, top 2% on TryHackMe, with eMAPT in progress. Looking for an internship or a junior pentesting role.</p>
       <ul class="actions">
-        {%- for link in site.data.links %}{% if link.id == "github" or link.id == "linkedin" %}
+        {%- if site.data.profile.cv != "" %}
+        <li><a href="{{ site.data.profile.cv | relative_url }}">CV</a></li>
+        {%- endif %}
+        {%- for link in site.data.links %}{% if link.id == "github" or link.id == "linkedin" or link.id == "email" %}
         {%- if link.url != "" %}
         <li><a href="{{ link.url }}">{{ link.label }}</a></li>
         {%- elsif site.launched != true %}
@@ -37,7 +40,7 @@ description: The offensive security portfolio of Muhammad Saeed (ZGxED), written
   <div class="featured">
     {%- assign featured = site.data.projects | where: "featured", true %}
     {%- for p in featured %}
-    {% include finding.html p=p %}
+    {% include finding.html p=p brief=true %}
     {%- endfor %}
   </div>
   <h3>Open a folder</h3>
@@ -65,11 +68,29 @@ description: The offensive security portfolio of Muhammad Saeed (ZGxED), written
   </ol>
 </section>
 
+<section id="skills">
+  <h2>Skills</h2>
+  <p>What I can do, and where I have done it.</p>
+  <h3>Technical</h3>
+  <dl class="subject skills">
+    {%- for s in site.data.skills.technical %}
+    <div><dt>{{ s.name }}</dt><dd>{{ s.proof }}</dd></div>
+    {%- endfor %}
+    <div><dt>Also use</dt><dd>{{ site.data.skills.also }}</dd></div>
+  </dl>
+  <h3>Working with people</h3>
+  <dl class="subject skills">
+    {%- for s in site.data.skills.soft %}
+    <div><dt>{{ s.name }}</dt><dd>{{ s.proof }}</dd></div>
+    {%- endfor %}
+  </dl>
+</section>
+
 <section id="credentials">
   <h2>Credentials verified</h2>
   <dl class="subject">
     {%- for c in site.data.credentials %}
-    <div><dt>{{ c.group }}</dt>{% for i in c["items"] %}<dd>{% if i.url and i.url != "" %}<a href="{{ i.url }}">{{ i.name }} certificate</a>{% else %}{{ i.name }}{% if i.needs_proof and site.launched != true %} <span class="pending">certificate pending</span>{% endif %}{% endif %}</dd>{% endfor %}</div>
+    <div><dt>{{ c.group }}</dt>{% for i in c["items"] %}<dd>{% if i.url and i.url != "" %}<a href="{{ i.url }}">{{ i.name }}</a>{% else %}{{ i.name }}{% if i.needs_proof and site.launched != true %} <span class="pending">certificate pending</span>{% endif %}{% endif %}</dd>{% endfor %}</div>
     {%- endfor %}
   </dl>
 </section>
@@ -82,5 +103,5 @@ description: The offensive security portfolio of Muhammad Saeed (ZGxED), written
   </ul>
 </section>
 
-<p class="out-of-scope">Outside the scope of this engagement: I read history, sociology and philosophy. <a href="{% include writing-url.html %}">See my writing</a></p>
+<p class="out-of-scope">Outside the scope of this engagement: I read history, sociology and philosophy.{% if site.data.profile.writing_url != "" or site.posts.size > 0 %} <a href="{% include writing-url.html %}">See my writing</a>{% endif %}</p>
 <p class="out-of-scope"><a href="?replay">Replay the intro</a></p>

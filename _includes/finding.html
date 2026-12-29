@@ -3,11 +3,23 @@
   <p class="finding-id">{{ include.p.id }}</p>
   <h3>{{ include.p.title }}</h3>
   <p>{{ include.p.summary }}</p>
+  {%- unless include.brief %}
+  {%- if include.p.role %}
+  <p><strong>My part:</strong> {{ include.p.role }}</p>
+  {%- endif %}
+  {%- if include.p.points %}
+  <ul>
+    {%- for point in include.p.points %}
+    <li>{{ point }}</li>
+    {%- endfor %}
+  </ul>
+  {%- endif %}
+  {%- endunless %}
   {%- if include.p.learned != "" %}
   <p><strong>What I learned:</strong> {{ include.p.learned }}</p>
   {%- endif %}
   <p class="finding-foot">
-    {%- if include.p.url != "" -%}<a href="{{ include.p.url }}">Open {{ include.p.title }}</a>{%- elsif site.launched != true -%}<span class="pending">link pending</span>{%- endif %}
+    {% include project-links.html p=include.p %}
     <span class="tags">{{ include.p.tags | join: ", " }}</span>
   </p>
 </article>

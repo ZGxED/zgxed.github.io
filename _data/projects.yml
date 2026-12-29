@@ -1,33 +1,98 @@
-# folder:   which folder it goes in (an id from folders.yml)
+# Every project, in one place.
+# category: its group on /projects/ (an id from categories.yml)
+# folder:   its folder on the report (an id from folders.yml). Leave it out and the
+#           project never appears under /zgxed/. Cyber and tech only.
 # featured: true also puts it on the front of the report. Keep it to two.
-# learned:  optional, hidden while empty
+# role:     your part in it, for team projects
+# points:   what was done and what came out, shown inside the folder
+# learned:  optional, in your own words, hidden while empty
 # image:    a file in assets/img/projects/, with alt describing it
 # whole:    true shows the full image instead of filling the frame (for charts)
-# video:    a YouTube video id, the part after watch?v=  ("pending" until you have it)
+# video:    a YouTube video id, the part after watch?v=
+# code:     optional second link, to the source
+- id: ZGX-06
+  title: AuthVault
+  category: security
+  folder: writeups
+  featured: true
+  image: authvault.webp
+  alt: "The AuthVault attack chain: exposed backup, forged token, SQL injection, cracked hash"
+  tags: [web, JWT, SQL injection, password cracking]
+  summary: Writeup of a practice web box where one exposed folder led to full compromise. All five flags captured.
+  points:
+    - Fuzzing found a public backup folder that leaked the source code and signing secret.
+    - The leaked secret let me forge an admin token and open the hidden API documentation.
+    - The admin search was open to UNION-based SQL injection, which dumped the user table.
+    - The passwords were peppered MD5. With the leaked pepper, John the Ripper recovered a login.
+  learned: ""
+  url: https://github.com/ZGxED/CTF-Writeups/tree/main/AuthVault
 - id: ZGX-01
   title: CL-CPPA-VANETs
+  category: security
   folder: security
   featured: true
   image: cl-cppa-vanets.webp
   whole: true
   alt: Chart of how the verifier decides on honest, forged, replayed and other messages
-  tags: [cryptography, privacy, vehicle networks]
-  summary: A university project on certificateless authentication for vehicle networks (VANETs), designed to preserve privacy conditionally.
+  tags: [cryptography, privacy, C++, OpenSSL]
+  summary: An authentication scheme for messages between cars. Receivers can trust a warning without learning who sent it, and only an authority can trace abuse.
+  role: Co-author, in a university team of two with Abdullah Zain Ali
+  points:
+    - Certificateless and pairing-free, built on the P-256 elliptic curve. The authority cannot sign in a vehicle's name.
+    - Written in C++17 with OpenSSL. Signing takes 1.3 µs online and verifying 54.6 µs.
+    - Checked by 62 automated tests and a network simulation with five types of attacker.
   learned: ""
   url: https://github.com/ZGxED/CL-CPPA-VANETs
 - id: ZGX-02
   title: Spam-Evasion
+  category: security
   folder: security
   image: spam-evasion.webp
   alt: The demo comparing one message as original, attacked and defended
-  tags: [machine learning, adversarial]
-  summary: A team project on spam detection built to hold up when the sender is actively trying to evade it.
+  tags: [machine learning, adversarial, Python]
+  summary: How easily can a spammer fool a machine learning filter, and how much of that can you win back?
+  role: Team lead, evaluation and presenter, in a team of five
+  points:
+    - Three classic models caught about 9 in 10 spam messages on clean data.
+    - After a combined attack that people could still read, they caught under 1 in 10.
+    - Text normalization plus adversarial training brought that back to about 8 in 10.
+    - The limit we found is that adversarial training did not carry over to attacks it had not seen.
   learned: ""
-  url: ""
+  url: https://github.com/ZGxED/Spam-Evasion
+- id: ZGX-07
+  title: Inside the Box
+  category: learning
+  folder: teaching
+  image: inside-the-box.webp
+  alt: The Inside the Box start screen, a computer whose parts can be clicked
+  tags: [operating systems, interactive, JavaScript]
+  summary: Operating systems you can click, watch and play with. Open the PC, pick a part, and see what the system does with it.
+  points:
+    - Twelve chapters, from computer basics to file systems.
+    - Includes simulators for topics such as CPU scheduling and deadlock.
+    - Plain HTML, CSS and JavaScript, with nothing to install.
+  learned: ""
+  url: https://zgxed.github.io/inside-the-box/
+  code: https://github.com/ZGxED/inside-the-box
+- id: ZGX-04
+  title: Attack Surface
+  category: learning
+  folder: teaching
+  image: software-security.webp
+  alt: The start screen of the Attack Surface revision page
+  tags: [web security, interactive, JavaScript]
+  summary: A clickable blueprint of a web system, from client to server to database, made for revising Software Security.
+  points:
+    - Each part opens a plain explanation, then a loop of observe, explain, repair and verify.
+    - The SQL labs run on a real SQLite database inside the browser.
+    - Comes with a question bank for exam practice.
+  learned: ""
+  url: https://zgxed.github.io/attack-surface/
+  code: https://github.com/ZGxED/attack-surface
 - id: ZGX-03
   title: SQL injection from scratch
+  category: videos
   folder: teaching
-  featured: true
   video: uOyr9eB0hWM
   tags: [web, YouTube, Arabic]
   summary: The first video on my YouTube channel. One hour in Arabic on the theory of SQL injection, explained through my own nine-step methodology.
@@ -35,18 +100,35 @@
   url: https://www.youtube.com/watch?v=uOyr9eB0hWM
 - id: ZGX-05
   title: Cybersecurity roadmap from zero
+  category: videos
   folder: teaching
   video: 9Cky6AnX5GU
   tags: [careers, YouTube, Arabic]
   summary: A 55-minute video in Arabic on how to start learning cybersecurity from scratch, with a full roadmap for 2026.
   learned: ""
   url: https://www.youtube.com/watch?v=9Cky6AnX5GU
-- id: ZGX-04
-  title: Software Security revision page
-  folder: teaching
-  image: software-security.webp
-  alt: The start screen of the Attack Surface revision page
-  tags: [web, interactive]
-  summary: An interactive map of the full client, server and DBMS architecture, made for revision.
+- id: ZGX-08
+  title: Qadiyati
+  category: apps
+  folder: software
+  tags: [Flutter, Firebase, Android]
+  summary: An Android shop for Palestinian heritage products, where most of each order goes to families in Gaza. A university project, so payments and donations are simulated.
+  points:
+    - Built with Flutter and Firebase.
+    - Still in development.
   learned: ""
-  url: ""
+  url: https://github.com/ZGxED/qadiyati
+- title: The wheel of the state
+  category: ideas
+  image: five-stages.webp
+  alt: A bronze gear in front of a painted classical city by a river
+  summary: Ibn Khaldun’s five stages of the state, as a gear you drag through painted scenes.
+  learned: ""
+  url: https://zgxed.github.io/five-stages/
+  code: https://github.com/ZGxED/five-stages
+# Hidden until there is something to open. Remove the # signs to show it.
+# - title: Theater & Architecture
+#   category: ideas
+#   summary: My own way of mapping a new subject, using mental scaffolding and zooming between scopes.
+#   learned: ""
+#   url: ""

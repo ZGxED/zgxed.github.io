@@ -20,6 +20,11 @@ plugins:
 defaults:
   - scope: { path: "", type: posts }
     values: { layout: post, lang: en }
+  # The picture shown when a link is shared (LinkedIn, WhatsApp).
+  - scope: { path: "" }
+    values: { image: { path: /assets/img/og-desk.jpg, width: 1200, height: 630, alt: "Muhammad Saeed, my desk" } }
+  - scope: { path: "zgxed" }
+    values: { image: { path: /assets/img/og-report.jpg, width: 1200, height: 630, alt: "Muhammad Saeed, offensive security report" } }
 
 exclude:
   - Gemfile

@@ -1,4 +1,4 @@
-# The vision board. Two ways to add to it:
+# The board at /board/. Two ways to add to it:
 #   1. Drop any picture into assets/img/board/ and it appears by itself.
 #   2. List it here to choose its place and describe it.
 # Quran text comes from a Quran database (alquran.cloud). Copy verses, never retype.
@@ -10,8 +10,6 @@
   alt: "Jon Snow in profile. Text: Kill the boy, and let the man be born."
 - photo: horseman.webp
   alt: "A horseman with a lance on a hill. Text: وما النفسُ إلا حيثُ يجعلها الفتى"
-- photo: superior-man.webp
-  alt: "The book The Way of the Superior Man by David Deida"
 - photo: obedience.webp
   alt: "A man in a head wrap pouring tea. Text: خير خصال المرء طاعة ربه، لا خير فيمن كان لله عاصيا"
 - ayah: وَقُلْ رَبِّ زِدْنِي عِلْمًا

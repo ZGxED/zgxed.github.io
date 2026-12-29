@@ -1,0 +1,2 @@
+{%- if include.p.url != "" -%}<a href="{{ include.p.url }}">Open {{ include.p.title }}</a>{%- elsif site.launched != true -%}<span class="pending">link pending</span>{%- endif %}
+{%- if include.p.code %} <a href="{{ include.p.code }}" aria-label="Source code of {{ include.p.title | escape }}">Source code</a>{% endif -%}
