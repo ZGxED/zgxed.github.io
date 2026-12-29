@@ -4,7 +4,7 @@ document.querySelectorAll('[data-copy]').forEach(function (el) {
   var label = el.textContent;
   el.hidden = false;
   el.addEventListener('click', function () {
-    navigator.clipboard.writeText(el.dataset.copy).then(function () { el.textContent = el.dataset.done || 'Copied'; }, function () { el.textContent = el.dataset.copy; });
+    navigator.clipboard.writeText(el.dataset.copy).then(function () { el.textContent = 'Copied'; }, function () { el.textContent = el.dataset.copy; });
     setTimeout(function () { el.textContent = label; }, 2500);
   });
 });
