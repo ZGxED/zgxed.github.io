@@ -212,10 +212,12 @@ li:not(.more) > .book:hover { transform: translateY(-10px); }
 .gain { color: #E0A048; }
 .locked .gain { color: transparent; -webkit-text-stroke: 1.5px #8A7350; background: linear-gradient(to top, #E0A048 var(--got), transparent 0); -webkit-background-clip: text; background-clip: text; }
 .won .gain { -webkit-text-stroke-color: #E0A048; text-shadow: 0 0 26px rgb(224 160 72 / 0.55); }
-.pain-log { min-height: 3em; margin: var(--space-4) 0 var(--space-2); font: 1rem / 1.5 var(--font-mono); color: #E8897D; }
+.pain-room { display: grid; margin: var(--space-4) 0 var(--space-2); }
+.pain-log { grid-area: 1 / 1; margin: 0; font: 1rem / 1.5 var(--font-mono); color: #E8897D; }
 .pain-log:empty { display: none; }
+.pain-log.room { visibility: hidden; }
 .won .pain-log { color: #7FE0A0; }
-.pain-try { min-height: 2.75rem; padding: 0 var(--space-4); border: 1px solid #8A7350; background: transparent; color: #F3E9D2; font: 1rem var(--font-mono); cursor: pointer; }
+.pain-try { min-width: 8.5em; touch-action: manipulation; min-height: 2.75rem; padding: 0 var(--space-4); border: 1px solid #8A7350; background: transparent; color: #F3E9D2; font: 1rem var(--font-mono); cursor: pointer; }
 .pain-try:hover { background: #F3E9D2; color: #14110F; }
 .pain-try[hidden] { display: none; }
 @media (prefers-reduced-motion: no-preference) { .shake { animation: shake 260ms; } }
