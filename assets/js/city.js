@@ -49,5 +49,13 @@
     show(hash);
   });
   addEventListener('popstate', function () { show(location.hash); });
-  show(location.hash, true);
+  var nav0 = performance.getEntriesByType('navigation')[0], fresh = !nav0 || nav0.type === 'navigate';
+  if (fresh && groups.some(function (g) { return '#' + g.id === location.hash; })) {
+    // A shared link to one district: see the whole city first, then fly in.
+    show(location.hash, true);
+    if (!still.matches) map.setAttribute('viewBox', whole);
+    var top = function () { scrollTo({ top: 0, behavior: 'instant' }); };
+    top();
+    addEventListener('load', function () { requestAnimationFrame(top); setTimeout(function () { show(location.hash); }, 900); });
+  } else show(location.hash, true);
 })();

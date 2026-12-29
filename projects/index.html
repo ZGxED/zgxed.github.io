@@ -2,6 +2,7 @@
 layout: hub
 title: My projects
 description: "Everything Muhammad Saeed makes, as a city: cybersecurity, interactive learning, videos, apps, history and faith."
+image: { path: /assets/img/og-map.jpg, width: 1200, height: 630, alt: "A map of Muhammad Saeed's projects, drawn as a city" }
 ---
 <p class="back"><a href="{{ '/' | relative_url }}">Back to the desk</a></p>
 <h1>My projects</h1>
@@ -38,5 +39,9 @@ description: "Everything Muhammad Saeed makes, as a city: cybersecurity, interac
 </section>
 {%- endif %}
 {%- endfor %}
+<a class="peek" href="{{ '/' | relative_url }}">
+  <span class="peek-text">This map is lying on my desk. <span class="tag">See the rest of the desk</span></span>
+  <span class="peek-things" aria-hidden="true"><span class="peek-cards">{% include cards.svg %}</span><span class="peek-laptop">{% include laptop.svg %}</span><span class="peek-cup">{% include cup.svg %}</span></span>
+</a>
 <script src="{{ '/assets/js/video.js' | relative_url }}" defer></script>
 <script src="{{ '/assets/js/city.js' | relative_url }}" defer></script>

@@ -27,6 +27,17 @@
   {%- if layout.section == "report" %}
   {% include turn-head.html %}
   {%- endif %}
+  {%- if layout.section == "hub" %}
+  <script>
+    // Only the desk and its map are joined by an animation, see hub.css.
+    addEventListener('pagereveal', function (e) {
+      if (!e.viewTransition) return;
+      var from = window.navigation && navigation.activation && navigation.activation.from;
+      var pair = from ? [new URL(from.url).pathname, location.pathname].sort().join() : '';
+      if (pair !== '{{ '/' | relative_url }},{{ '/projects/' | relative_url }}') e.viewTransition.skipTransition();
+    });
+  </script>
+  {%- endif %}
   {%- if page.intro %}
   <link rel="stylesheet" href="{{ '/assets/css/intro.css' | relative_url }}">
   {% include intro-head.html %}

@@ -84,6 +84,26 @@
 .pin.ayah p { margin: 0 0 var(--space-1); line-height: 2; }
 .pin.ayah cite { font-style: normal; font-size: 1rem; color: #E6C27A; }
 
+/* The map shrinks to its place on the desk, and grows back out of it. */
+@view-transition { navigation: auto; }
+@media (prefers-reduced-motion: reduce) { @view-transition { navigation: none; } }
+.map-frame, .thing.map svg { view-transition-name: city-map; }
+::view-transition-group(city-map) { animation-duration: 800ms; animation-timing-function: cubic-bezier(0.4, 0, 0.1, 1); }
+
+/* The end of the projects page: the edge of the desk, for people who came by a link. */
+.peek { display: block; margin-top: var(--space-16); margin-bottom: calc(-1 * var(--space-16)); color: var(--text); text-decoration: none; }
+.peek-text { display: block; text-align: center; font-size: 1.25rem; }
+.peek .tag { display: table; margin: var(--space-3) auto 0; text-decoration: underline; }
+.peek:hover .tag, .peek:focus-visible .tag { background: var(--amber); }
+.peek-things { display: block; position: relative; height: 11rem; margin-top: var(--space-6); overflow: hidden; }
+.peek-things > span { position: absolute; filter: drop-shadow(3px 5px 5px rgb(12 5 1 / 0.55)); transition: transform 350ms; }
+.peek-things svg { display: block; width: 100%; }
+.peek-laptop { left: 50%; top: 1.5rem; width: 21rem; margin-left: -10.5rem; }
+.peek-cards { left: 2%; top: 3.5rem; width: 15rem; }
+.peek-cup { right: 5%; top: 5rem; width: 9rem; }
+.peek:hover .peek-things > span, .peek:focus-visible .peek-things > span { transform: translateY(-0.8rem); }
+@media (max-width: 47.99rem) { .peek-things { margin-inline: calc(-1 * var(--space-4)); } .peek-cards { display: none; } .peek-laptop { left: -2rem; margin: 0; width: 17rem; } .peek-cup { right: 1rem; width: 6.5rem; } }
+
 /* The letter to my mother. */
 .mother { max-width: 52rem; margin: 0 auto; }
 .envelope { display: none; }
@@ -175,7 +195,7 @@
   .map-frame { margin-inline: calc(-1 * var(--space-3)); }
   .ground text { font-size: 38px; stroke-width: 9px; }
   .inside .ground text { font-size: 30px; }
-  .place text { font-size: 20px; }
+  .place text { font-size: 17px; }
 }
 
 .work:focus { outline: 4px solid var(--amber); outline-offset: 4px; }
