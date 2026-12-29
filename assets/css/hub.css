@@ -122,6 +122,7 @@
 .shelf .book-author:lang(ar) { font-size: 1.05rem; }
 @media (min-width: 60rem) {
   .rows { display: flex; gap: 3px; padding: 0 var(--space-6); border-bottom: 16px solid #6E4526; box-shadow: 0 10px 14px -4px rgb(12 5 1 / 0.6); }
+  .shelf { margin-top: max(4rem, 43rem - 48.6vw); } /* the Find me card hangs below a small desk */
   .rows ul { padding: 0; border: 0; box-shadow: none; }
   .book { flex: none; width: calc(var(--w) * 1.5rem + 1rem); }
 }
