@@ -6,6 +6,11 @@ description: The pictures and verses Muhammad Saeed keeps in front of him.
 <p class="back"><a href="{{ '/' | relative_url }}">Back to the desk</a></p>
 <section id="board" class="board" aria-labelledby="board-title">
   <h1 id="board-title">What drives me</h1>
+  <ul class="ayat">
+    {%- for pin in site.data.vision %}{% if pin.ayah %}
+    <li class="pin ayah" lang="ar" dir="rtl"><p>﴿{{ pin.ayah }}﴾</p><cite>{{ pin.ref }}</cite></li>
+    {%- endif %}{% endfor %}
+  </ul>
   <ul>
     {%- assign listed = site.data.vision | map: "photo" | join: "|" %}
     {%- for pin in site.data.vision %}
@@ -16,8 +21,6 @@ description: The pictures and verses Muhammad Saeed keeps in front of him.
     <li class="pin {{ pin.poster }}">{% include {{ file }} %}</li>
     {%- elsif pin.hadith %}
     <li class="pin ayah" lang="ar" dir="rtl"><p>«{{ pin.hadith }}»</p><cite>{{ pin.ref }}</cite></li>
-    {%- else %}
-    <li class="pin ayah" lang="ar" dir="rtl"><p>﴿{{ pin.ayah }}﴾</p><cite>{{ pin.ref }}</cite></li>
     {%- endif %}
     {%- endfor %}
     {%- for f in site.static_files %}

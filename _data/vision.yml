@@ -2,26 +2,25 @@
 #   1. Drop any picture into assets/img/board/ and it appears by itself.
 #   2. List it here to choose its place and describe it.
 # poster: a drawing in _includes/poster-NAME.html. hadith: text copied from the collection.
+# Verses always show first, in their own row at the top of the board, out of respect.
 # Quran text comes from a Quran database (alquran.cloud). Copy verses, never retype.
-- photo: your-limit.webp
-  alt: "Batman standing in the rain. Text: So.. That's your limit"
 - ayah: وَأَنْ لَيْسَ لِلْإِنْسَانِ إِلَّا مَا سَعَىٰ
   ref: النجم ٣٩
-- poster: pawn
-- poster: pain
-- photo: kill-the-boy.webp
-  alt: "Jon Snow in profile. Text: Kill the boy, and let the man be born."
-- photo: horseman.webp
-  alt: "A horseman with a lance on a hill. Text: وما النفسُ إلا حيثُ يجعلها الفتى"
-- photo: obedience.webp
-  alt: "A man in a head wrap pouring tea. Text: خير خصال المرء طاعة ربه، لا خير فيمن كان لله عاصيا"
 - ayah: وَقُلْ رَبِّ زِدْنِي عِلْمًا
   ref: طه ١١٤
-- photo: lion.webp
-  alt: "Painting of a young man in the desert, holding open the jaws of a lion with his bare hands"
-- hadith: احْرِصْ عَلَى مَا يَنْفَعُكَ وَاسْتَعِنْ بِاللَّهِ وَلاَ تَعْجِزْ
-  ref: صحيح مسلم ٢٦٦٤
 - photo: tawakkul.webp
   alt: "A lone man facing an army. Text: And whoever relies upon Allah, then He is sufficient for him. Surah At-Talaq 65:3"
+- photo: horseman.webp
+  alt: "A horseman with a lance on a hill. Text: وما النفسُ إلا حيثُ يجعلها الفتى"
 - photo: marble-sculptor.webp
   alt: "Statue of a man carving himself. Text: Man cannot remake himself without suffering, for he is both the marble and the sculptor. Alexis Carrel"
+- photo: your-limit.webp
+  alt: "Batman standing in the rain. Text: So.. That's your limit"
+- photo: obedience.webp
+  alt: "A man in a head wrap pouring tea. Text: خير خصال المرء طاعة ربه، لا خير فيمن كان لله عاصيا"
+- poster: pain
+- hadith: احْرِصْ عَلَى مَا يَنْفَعُكَ وَاسْتَعِنْ بِاللَّهِ وَلاَ تَعْجِزْ
+  ref: صحيح مسلم ٢٦٦٤
+- photo: kill-the-boy.webp
+  alt: "Jon Snow in profile. Text: Kill the boy, and let the man be born."
+- poster: pawn

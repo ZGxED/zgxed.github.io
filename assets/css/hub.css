@@ -73,6 +73,7 @@
 }
 .board h1 { margin: 0 0 var(--space-4); }
 .board ul { list-style: none; margin: 0; padding: 0; max-width: none; columns: 2; column-gap: var(--space-2); }
+.board .ayat { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr)); gap: 0 var(--space-4); margin-bottom: var(--space-2); }
 .pin { position: relative; break-inside: avoid; margin-bottom: var(--space-3); padding: 5px; background: #FBF5E6; box-shadow: 2px 4px 7px rgb(30 12 2 / 0.5); rotate: -1.2deg; }
 .pin:nth-child(2n) { rotate: 1deg; }
 .pin:nth-child(3n) { rotate: -0.5deg; }
