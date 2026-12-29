@@ -16,11 +16,11 @@
   var lit = night || (now.getMonth() === 2 && now.getDate() === 27) || /[?&]lit\b/.test(location.search);
   spots.forEach(function (s) { s.classList.toggle('lit', lit); });
   if (!next) return;
-  if (night) next.textContent = 'ملاحظة: الليلة ليلة النصف من شعبان، فلا تنسوها من الدعاء.';
+  if (night) next.textContent = 'الليلة ذكراها. لا تنسوها من دعائكم.';
   else {
     var d = new Date(now.getFullYear(), now.getMonth(), now.getDate(), 12);
     for (var i = 0; i < 400 && !(is(d, 14)); i++) d.setDate(d.getDate() + 1);
-    next.textContent = 'ملاحظة: ليلة النصف من شعبان القادمة مساء ' + new Intl.DateTimeFormat('ar-EG-u-ca-gregory', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }).format(d) + ' تقريبًا، بحسب رؤية الهلال. لا تنسوها من الدعاء.';
+    next.textContent = 'ذكراها القادمة ليلة النصف من شعبان، حوالي ' + new Intl.DateTimeFormat('ar-EG-u-ca-gregory', { day: 'numeric', month: 'long', year: 'numeric' }).format(d) + '. لا تنسوها من دعائكم.';
   }
   next.hidden = false;
 })();
@@ -50,7 +50,7 @@
       heart.style.setProperty('--gap', 1 - done / seams.length);
       if (done < seams.length) return;
       heart.classList.add('whole');
-      say.innerHTML = 'جزاك الله خيرًا. سيعود القلب مكسورًا لمن يأتي بعدك، ليدعو لها هو أيضًا. <span lang="en" dir="ltr">Thank you. The heart will be broken again for the next visitor, so they can pray for her too.</span>';
+      say.innerHTML = 'جزاك الله خيرًا، ورحم أمي وأمهات المسلمين. <span lang="en" dir="ltr">Thank you for praying for her.</span>';
     });
   });
 })();

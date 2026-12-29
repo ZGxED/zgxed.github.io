@@ -129,7 +129,7 @@
 .duas li { padding: var(--space-6) 0; border-top: 1px solid #DCC9A0; }
 .duas p { margin: 0 0 var(--space-3); font-size: 1.4rem; line-height: 2.1; text-wrap: pretty; }
 .duas div { display: flex; align-items: center; gap: var(--space-4); }
-.duas cite, .source { font-style: normal; font-size: 0.95rem; color: #55402F; }
+.duas cite { font-style: normal; font-size: 0.95rem; color: #55402F; }
 .ameen { min-width: 6.5rem; min-height: 2.75rem; padding: 0 var(--space-4); border: 2px solid var(--stamp); background: transparent; color: var(--stamp); font: 700 1.25rem / 1.4 var(--font-arabic); cursor: pointer; }
 .ameen:hover { background: #F3DDD0; }
 .ameen[aria-pressed="true"] { background: #E9BC55; border-color: #B98A3E; color: #3B2618; cursor: default; }
