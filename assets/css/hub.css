@@ -163,6 +163,26 @@
   .mend .heart { width: 100%; }
 }
 
+/* Posters on the board. */
+.pin.pain { padding: var(--space-12) var(--space-3) var(--space-6); background: #14110F; border: 5px solid #FBF5E6; color: #F3E9D2; text-align: center; }
+.pain-words { margin: 0; font: 600 clamp(2.6rem, 11.5vw, 5.4rem) / 1 "Barlow Condensed", sans-serif; }
+.pain-words span { display: block; }
+.gain { color: #E0A048; }
+.locked .gain { color: transparent; -webkit-text-stroke: 1.5px #8A7350; background: linear-gradient(to top, #E0A048 var(--got), transparent 0); -webkit-background-clip: text; background-clip: text; }
+.won .gain { -webkit-text-stroke-color: #E0A048; text-shadow: 0 0 26px rgb(224 160 72 / 0.55); }
+.pain-log { min-height: 3em; margin: var(--space-4) 0 var(--space-2); font: 1rem / 1.5 var(--font-mono); color: #E8897D; }
+.pain-log:empty { display: none; }
+.won .pain-log { color: #7FE0A0; }
+.pain-try { min-height: 2.75rem; padding: 0 var(--space-4); border: 1px solid #8A7350; background: transparent; color: #F3E9D2; font: 1rem var(--font-mono); cursor: pointer; }
+.pain-try:hover { background: #F3E9D2; color: #14110F; }
+.pain-try[hidden] { display: none; }
+@media (prefers-reduced-motion: no-preference) { .shake { animation: shake 260ms; } }
+@keyframes shake { 25% { transform: translateX(-6px); } 50% { transform: translateX(6px); } 75% { transform: translateX(-3px); } }
+@media (min-width: 40rem) { .pain-words { font-size: clamp(3rem, 7.2vw, 5.4rem); } }
+.pawn svg { display: block; width: 100%; }
+.pin.pawn p { margin: 0; padding: var(--space-3) var(--space-2) var(--space-2); font-size: 1.1rem; line-height: 1.4; text-align: center; text-wrap: balance; }
+@media (max-width: 39.99rem) { .pain-words { font-size: 10.5vw; } .pain-log, .pain-try { font-size: 0.85rem; } .pin.pawn p { font-size: 1rem; } }
+
 .jump { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-3); }
 .jump a { display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0 var(--space-3); background: var(--paper); color: var(--ink); text-decoration: none; box-shadow: 1px 2px 3px rgb(12 5 1 / 0.5); }
 .jump a:hover { background: var(--amber); }

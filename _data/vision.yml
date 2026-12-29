@@ -1,11 +1,13 @@
 # The board at /board/. Two ways to add to it:
 #   1. Drop any picture into assets/img/board/ and it appears by itself.
 #   2. List it here to choose its place and describe it.
+# poster: a drawing in _includes/poster-NAME.html. hadith: text copied from the collection.
 # Quran text comes from a Quran database (alquran.cloud). Copy verses, never retype.
 - photo: your-limit.webp
   alt: "Batman standing in the rain. Text: So.. That's your limit"
 - ayah: وَأَنْ لَيْسَ لِلْإِنْسَانِ إِلَّا مَا سَعَىٰ
   ref: النجم ٣٩
+- poster: pawn
 - photo: kill-the-boy.webp
   alt: "Jon Snow in profile. Text: Kill the boy, and let the man be born."
 - photo: horseman.webp
@@ -14,6 +16,9 @@
   alt: "A man in a head wrap pouring tea. Text: خير خصال المرء طاعة ربه، لا خير فيمن كان لله عاصيا"
 - ayah: وَقُلْ رَبِّ زِدْنِي عِلْمًا
   ref: طه ١١٤
+- poster: pain
+- hadith: احْرِصْ عَلَى مَا يَنْفَعُكَ وَاسْتَعِنْ بِاللَّهِ وَلاَ تَعْجِزْ
+  ref: صحيح مسلم ٢٦٦٤
 - photo: tawakkul.webp
   alt: "A lone man facing an army. Text: And whoever relies upon Allah, then He is sufficient for him. Surah At-Talaq 65:3"
 - photo: marble-sculptor.webp

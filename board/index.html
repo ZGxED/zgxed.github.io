@@ -11,6 +11,11 @@ description: The pictures and verses Muhammad Saeed keeps in front of him.
     {%- for pin in site.data.vision %}
     {%- if pin.photo %}
     <li class="pin"><img src="{{ '/assets/img/board/' | append: pin.photo | relative_url }}" alt="{{ pin.alt | escape }}" loading="lazy"></li>
+    {%- elsif pin.poster %}
+    {%- assign file = "poster-" | append: pin.poster | append: ".html" %}
+    <li class="pin {{ pin.poster }}">{% include {{ file }} %}</li>
+    {%- elsif pin.hadith %}
+    <li class="pin ayah" lang="ar" dir="rtl"><p>«{{ pin.hadith }}»</p><cite>{{ pin.ref }}</cite></li>
     {%- else %}
     <li class="pin ayah" lang="ar" dir="rtl"><p>﴿{{ pin.ayah }}﴾</p><cite>{{ pin.ref }}</cite></li>
     {%- endif %}
@@ -22,3 +27,4 @@ description: The pictures and verses Muhammad Saeed keeps in front of him.
     {%- endfor %}
   </ul>
 </section>
+<script src="{{ '/assets/js/pain.js' | relative_url }}" defer></script>
