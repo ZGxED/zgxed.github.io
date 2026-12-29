@@ -3,7 +3,7 @@ layout: hub
 ---
 {%- assign writing = false %}
 {%- if site.data.profile.writing_url != "" or site.posts.size > 0 %}{% assign writing = true %}{% endif %}
-<section class="desk{% unless writing %} no-writing{% endunless %}" aria-labelledby="name">
+<section class="desk" aria-labelledby="name">
   <div class="name">
     <h1 id="name">Muhammad Saeed</h1>
     {%- if site.data.profile.slogan %}
@@ -29,9 +29,7 @@ layout: hub
     </ul>
   </nav>
   <a class="thing laptop" href="{{ '/zgxed/' | relative_url }}">{% include laptop.svg %}<span class="tag">ZGxED, my security work</span></a>
-  {%- if writing %}
   <a class="thing notebook" href="{% include writing-url.html %}">{% include notebook.svg %}<span class="tag">My writing</span></a>
-  {%- endif %}
   <a class="thing map" href="{{ '/projects/' | relative_url }}">{% include map.svg %}<span class="tag">My projects</span></a>
   <a class="thing cards" href="{{ '/board/' | relative_url }}">{% include cards.svg %}<span class="tag">What drives me</span></a>
   <a class="thing mother-letter" data-mother href="{{ '/mother/' | relative_url }}"><span class="sealed-letter">{% include letter.svg %}{% include heart.svg id="desk" %}</span><span class="tag">To my beloved mother</span></a>

@@ -1,23 +1,33 @@
 ---
-layout: writing
+layout: hub
 title: Writing
 description: Essays by Muhammad Saeed in Arabic and English.
 sitemap: false # remove this line with the first essay
 ---
+<p class="back"><a href="{{ '/' | relative_url }}">Back to the desk</a></p>
 {%- if site.data.profile.writing_url != "" %}
 <meta http-equiv="refresh" content="0; url={{ site.data.profile.writing_url }}">
 <h1>Writing</h1>
 <p><a href="{{ site.data.profile.writing_url }}">Read my writing</a></p>
+{%- elsif site.posts.size == 0 %}
+<div class="spread">
+  <section class="leaf">
+    <h1>My writing</h1>
+    <p class="ink">Coming soon.</p>
+    <p>Essays on history, sociology and Islamic philosophy.</p>
+  </section>
+  <section class="leaf" lang="ar" dir="rtl">
+    <h2>كتاباتي</h2>
+    <p class="ink">قريبًا.</p>
+    <p>مقالات في التاريخ وعلم الاجتماع والفلسفة الإسلامية.</p>
+  </section>
+</div>
 {%- else %}
 <h1>Writing</h1>
 <p>Essays in Arabic and English on history, sociology and Islamic philosophy.</p>
-{%- if site.posts.size == 0 %}
-<p>First essay coming soon.</p>
-{%- else %}
 <ul>
   {%- for post in site.posts %}
   <li lang="{{ post.lang }}" dir="{% if post.lang == 'ar' %}rtl{% else %}ltr{% endif %}"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
   {%- endfor %}
 </ul>
-{%- endif %}
 {%- endif %}

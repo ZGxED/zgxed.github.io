@@ -34,7 +34,8 @@
 .seams .gold { stroke-dashoffset: 0; opacity: 1; }
 /* On her nights the seal glows, see mother.js. */
 .lit .heart { filter: drop-shadow(0 0 8px rgb(255 205 110 / 0.95)) drop-shadow(0 0 26px rgb(255 185 80 / 0.8)); }
-.cup { width: 62%; margin-inline: auto; }
+.desk > .cup { grid-column: 1 / -1; }
+.cup { width: 31%; margin-inline: auto; }
 .tag {
   display: inline-block; position: relative;
   margin-top: var(--space-3); padding: var(--space-1) var(--space-3);
@@ -105,6 +106,26 @@
 .peek-cup { right: 5%; top: 5rem; width: 9rem; }
 .peek:hover .peek-things > span, .peek:focus-visible .peek-things > span { transform: translateY(-0.8rem); }
 @media (max-width: 47.99rem) { .peek-things { margin-inline: calc(-1 * var(--space-4)); } .peek-cards { display: none; } .peek-laptop { left: -2rem; margin: 0; width: 17rem; } .peek-cup { right: 1rem; width: 6.5rem; } }
+
+/* The empty notebook at /writing/, until the first essay. */
+.spread { display: grid; max-width: 62rem; margin: var(--space-8) auto 0; padding: 10px; background: #6B2A22; border-radius: 8px; box-shadow: 8px 14px 28px rgb(12 5 1 / 0.5); }
+.leaf { min-height: 19rem; padding: var(--space-8) var(--space-6); color: var(--ink); background: repeating-linear-gradient(transparent 0 2.35rem, #D9CBA9 2.35rem calc(2.35rem + 1px)), #F7EFDC; }
+.leaf + .leaf { border-top: 1px solid #B9A888; }
+.leaf h1, .leaf h2 { margin: 0; font-size: 1.25rem; font-weight: 600; letter-spacing: 0; }
+.leaf .ink { width: fit-content; margin: var(--space-8) 0 var(--space-6); padding: 0 0.15em; font-size: clamp(2.6rem, 6vw, 4rem); line-height: 1.4; font-style: italic; color: #1F2F55; }
+.leaf .ink:lang(ar) { font-family: "Aref Ruqaa", var(--font-arabic); font-style: normal; line-height: 1.6; margin-top: var(--space-6); }
+@media (prefers-reduced-motion: no-preference) {
+  .ink { animation: write 1.6s 500ms both linear; }
+  .ink:lang(ar) { animation: write-ar 1.2s 2.2s both linear; }
+}
+@keyframes write { from { clip-path: inset(-20% 100% -20% 0); } to { clip-path: inset(-20% 0 -20% 0); } }
+@keyframes write-ar { from { clip-path: inset(-20% 0 -20% 100%); } to { clip-path: inset(-20% 0 -20% 0); } }
+@media (min-width: 48rem) {
+  .spread { grid-template-columns: 1fr 1fr; }
+  .leaf { min-height: 30rem; padding: var(--space-12) var(--space-8); }
+  .leaf + .leaf { border-top: 0; border-inline-end: 1px solid #B9A888; box-shadow: inset 18px 0 22px -18px rgb(90 60 20 / 0.45); }
+  .leaf:first-child { box-shadow: inset -18px 0 22px -18px rgb(90 60 20 / 0.45); }
+}
 
 /* The letter to my mother. */
 .mother { max-width: 52rem; margin: 0 auto; }
@@ -242,14 +263,11 @@
   .me { left: 80%; top: 0; width: 14.5%; max-width: none; padding: 8px 8px 28px; }
   .findme { left: 0; top: 35%; width: 25%; }
   .laptop { left: 31%; top: 2%; width: 39%; max-width: none; }
-  .notebook { left: 30%; top: 62%; width: 26%; }
+  .notebook { left: 30%; top: 65%; width: 23%; }
   .cup { left: 7%; top: 85%; width: 11%; }
-  .map { left: 74%; top: 32%; width: 25%; }
-  .cards { left: 70%; top: 66%; width: 23%; }
-  .mother-letter { left: 56%; top: 74%; width: 13%; }
-  .no-writing .mother-letter { left: 76%; top: 74%; width: 20%; }
-  .no-writing .cards { left: 38%; top: 63%; width: 25%; }
-  .no-writing .map { top: 40%; }
+  .map { left: 74%; top: 40%; width: 25%; }
+  .cards { left: 54%; top: 65%; width: 19%; }
+  .mother-letter { left: 78%; top: 74%; width: 19%; }
   .board { margin-top: var(--space-8); padding: var(--space-6); }
 }
 /* Not enough desk for the cup here: it would cover the links. */
