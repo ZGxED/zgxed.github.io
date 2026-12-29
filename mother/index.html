@@ -1,0 +1,49 @@
+---
+layout: hub
+lang: ar
+title: رسالة إلى أمي الحبيبة
+description: توفيت أمي الغالية ليلة النصف من شعبان ١٤٤٢ هـ. هذه رسالتي إليها، فادعُ لها.
+---
+{%- assign m = site.data.mother %}
+<p class="back"><a href="{{ '/' | relative_url }}">العودة إلى المكتب</a></p>
+<div class="mother" data-mother>
+  <script>document.currentScript.parentNode.classList.add('sealed')</script>
+  <button class="envelope" type="button" aria-label="افتح الرسالة">
+    <span class="env-body"><span class="env-back"></span><span class="env-paper"></span><span class="env-front"></span><span class="env-flap"></span><span class="env-seal">{% include heart.svg id="seal" %}</span></span>
+    <span class="env-hint">افتح الرسالة <span lang="en" dir="ltr">Open the letter</span></span>
+  </button>
+  <article class="letter">
+    <header>
+      <div class="post" aria-hidden="true">
+        <svg class="stamp" viewBox="0 0 100 124"><path d="M4 4h92v116H4z" fill="#FBF5E6" stroke="#FBF5E6" stroke-width="7" stroke-dasharray="0 9.050" stroke-linecap="round"/><path d="M11 11h78v102H11z" fill="#22344A"/><circle cx="50" cy="44" r="21" fill="#F6E7BE"/><path d="M36 32a21 21 0 0 0 1 28 23 23 0 0 1-1-28z" fill="#22344A" opacity=".55"/><g fill="#E3D3A6"><circle cx="43" cy="38" r="3"/><circle cx="56" cy="51" r="4"/><circle cx="57" cy="36" r="2"/></g><path d="M11 113V95h10v-6q0-9 10-13 10 4 10 13v6h8V72h2l3-7 3 7h2v23h9v-8h12v8h9v18z" fill="#101B28"/></svg>
+        <svg class="postmark" viewBox="0 0 150 150"><g fill="none" stroke="currentColor" stroke-width="2.500"><circle cx="75" cy="75" r="68"/><circle cx="75" cy="75" r="60"/></g><g fill="currentColor" text-anchor="middle"><text x="75" y="52">ليلة النصف</text><text x="75" y="76">من شعبان ١٤٤٢</text><text x="75" y="103">٢٧ مارس ٢٠٢١</text></g></svg>
+      </div>
+      <p class="intro">توفيت أمي الغالية{% if m.name != "" %} {{ m.name }}{% endif %} ليلة النصف من شعبان ١٤٤٢ هـ، ٢٧ مارس ٢٠٢١ م. هذه رسالتي إليها، وصدقة عنها. اقرأها معي، وادعُ لها.</p>
+      <p class="intro" lang="en" dir="ltr">My beloved mother died on the night of mid-Sha‘ban 1442, 27 March 2021. This is my letter to her, and a sadaqa on her behalf. Read it with me, and pray for her.</p>
+    </header>
+    <div class="hand">
+      <h1 tabindex="-1">أمي الحبيبة،</h1>
+      <p>على هذا المكتب كل ما صنعته، وأتمنى لو أنكِ رأيتِه.</p>
+      {%- if m.memory != "" %}
+      <p>{{ m.memory }}</p>
+      {%- endif %}
+      <p>رحلتِ في ليلة كاد قمرها أن يكتمل، وانكسر في قلبي شيء لا يجبره إلا الله.</p>
+      <p>أحبكِ. وأجمل ما أرسله إليكِ اليوم الدعاء.</p>
+    </div>
+    <div class="mend">
+      <div class="mend-heart">
+        {% include heart.svg id="mend" %}
+        <p class="mend-say" aria-live="polite">قل آمين بعد كل دعاء، يُجبر كسر من هذا القلب. <span lang="en" dir="ltr">Say ameen after each dua, and one break is mended.</span></p>
+      </div>
+      <ol class="duas">
+        {%- for d in m.duas %}
+        <li><p>{{ d.text }}</p><div><button type="button" class="ameen" aria-pressed="false">آمين</button><cite>{{ d.ref }}</cite></div></li>
+        {%- endfor %}
+      </ol>
+    </div>
+    <p class="source">أدعية مأثورة عن النبي ﷺ للميت، بصيغة المؤنث.</p>
+    <p class="hand sign">ابنكِ<br>محمد</p>
+    <p class="ps" data-next hidden></p>
+  </article>
+</div>
+<script src="{{ '/assets/js/mother.js' | relative_url }}" defer></script>

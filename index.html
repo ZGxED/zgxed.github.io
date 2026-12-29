@@ -33,7 +33,7 @@ layout: hub
   {%- endif %}
   <a class="thing map" href="{{ '/projects/' | relative_url }}">{% include map.svg %}<span class="tag">My projects</span></a>
   <a class="thing cards" href="{{ '/board/' | relative_url }}">{% include cards.svg %}<span class="tag">What drives me</span></a>
-  <a class="thing lantern" data-lantern href="{{ '/sadaqa/' | relative_url }}">{% include lantern.svg %}<span class="tag">For my mother</span></a>
+  <a class="thing mother-letter" data-mother href="{{ '/mother/' | relative_url }}"><span class="sealed-letter">{% include letter.svg %}{% include heart.svg id="desk" %}</span><span class="tag">To my beloved mother</span></a>
   <div class="cup">{% include cup.svg %}</div>
 </section>
-<script src="{{ '/assets/js/lantern.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/mother.js' | relative_url }}" defer></script>
