@@ -107,6 +107,25 @@
 .peek:hover .peek-things > span, .peek:focus-visible .peek-things > span { transform: translateY(-0.8rem); }
 @media (max-width: 47.99rem) { .peek-things { margin-inline: calc(-1 * var(--space-4)); } .peek-cards { display: none; } .peek-laptop { left: -2rem; margin: 0; width: 17rem; } .peek-cup { right: 1rem; width: 6.5rem; } }
 
+/* The bookshelf. Two shelves on a phone, one on a wide screen. */
+.shelf { margin-top: var(--space-16); }
+.shelf h2 { margin: 0 0 var(--space-4); font-size: 1.25rem; }
+.rows { display: grid; gap: var(--space-8); }
+.rows ul { display: flex; align-items: flex-end; gap: 3px; height: 21.5rem; margin: 0; padding: 0 var(--space-2); max-width: none; list-style: none; border-bottom: 16px solid #6E4526; box-shadow: 0 10px 14px -4px rgb(12 5 1 / 0.6); }
+.book { flex: var(--w) 1 0; min-width: 2.6rem; max-width: 6rem; height: var(--h); display: flex; justify-content: space-between; align-items: center; gap: var(--space-2); writing-mode: vertical-rl; padding: 1.4rem 0; white-space: nowrap; color: #F6E9CC; border-radius: 3px 3px 0 0;
+  background: linear-gradient(#E0B45C, #E0B45C) 0 0.7rem / 100% 2px no-repeat, linear-gradient(#E0B45C, #E0B45C) 0 calc(100% - 0.7rem) / 100% 2px no-repeat, linear-gradient(90deg, rgb(0 0 0 / 0.35), rgb(255 255 255 / 0.12) 25%, transparent 60%, rgb(0 0 0 / 0.3)), var(--c); transition: transform var(--quick); }
+.book:hover { transform: translateY(-10px); }
+.shelf .book { font-size: 1rem; line-height: 1.2; }
+.book-title { font-weight: 600; }
+.shelf .book-title:lang(ar) { font-weight: 700; font-size: 1.35rem; }
+.book-author { font-size: 0.8rem; }
+.shelf .book-author:lang(ar) { font-size: 1.05rem; }
+@media (min-width: 60rem) {
+  .rows { display: flex; gap: 3px; padding: 0 var(--space-6); border-bottom: 16px solid #6E4526; box-shadow: 0 10px 14px -4px rgb(12 5 1 / 0.6); }
+  .rows ul { padding: 0; border: 0; box-shadow: none; }
+  .book { flex: none; width: calc(var(--w) * 1.5rem + 1rem); }
+}
+
 /* The empty notebook at /writing/, until the first essay. */
 .spread { display: grid; max-width: 62rem; margin: var(--space-8) auto 0; padding: 10px; background: #6B2A22; border-radius: 8px; box-shadow: 8px 14px 28px rgb(12 5 1 / 0.5); }
 .leaf { min-height: 19rem; padding: var(--space-8) var(--space-6); color: var(--ink); background: repeating-linear-gradient(transparent 0 2.35rem, #D9CBA9 2.35rem calc(2.35rem + 1px)), #F7EFDC; }

@@ -1,0 +1,12 @@
+# The shelf under the desk. One line per book the owner has read, in shelf order.
+# size: thickness of the spine, 1 to 3. tall: height in percent. No opinions here, only title and author.
+- { title: البداية والنهاية, author: ابن كثير, lang: ar, color: "#1F3A34", size: 3, tall: 100 }
+- { title: الداء والدواء, author: ابن القيم, lang: ar, color: "#6B2A22", size: 2, tall: 92 }
+- { title: "1984", author: Orwell, color: "#2B2926", size: 1.6, tall: 84 }
+- { title: Animal Farm, author: Orwell, color: "#A3322B", size: 1.2, tall: 80 }
+- { title: The Trial, author: Kafka, color: "#8A6428", size: 1.5, tall: 86 }
+- { title: The Metamorphosis, author: Kafka, color: "#4A5A3A", size: 1.2, tall: 82 }
+- { title: White Nights, author: Dostoevsky, color: "#31465A", size: 1.2, tall: 88 }
+- { title: Crime and Punishment, author: Dostoevsky, color: "#5A2130", size: 2.2, tall: 95 }
+- { title: The Brothers Karamazov, author: Dostoevsky, color: "#24304A", size: 3, tall: 98 }
+- { title: "Who Moved My Cheese?", author: Johnson, color: "#A86F1E", size: 1.2, tall: 90 }
