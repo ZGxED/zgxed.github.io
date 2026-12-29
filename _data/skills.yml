@@ -5,10 +5,9 @@ technical:
   - { name: C++, used: [CL-CPPA-VANETs] }
   - { name: JavaScript, used: [Attack Surface, Inside the Box] }
   - { name: Java and Spring Boot, used: [Library management system] }
-  - { name: PHP and MySQL, used: [ImpostorHunt] }
   - { name: Flutter and Firebase, used: [Qadiyati] }
   - { name: "ffuf, sqlmap, John the Ripper", used: [AuthVault] }
-also: "Burp Suite, Nmap, Nuclei, Metasploit, Wireshark, Hashcat, BloodHound, Bash, Kali Linux, Windows Server"
+also: "Burp Suite, Nmap, Nuclei, Metasploit, Wireshark, Hashcat, BloodHound, Bash, PHP, MySQL, Kali Linux, Windows Server"
 soft:
   - { name: Leadership, proof: "Led a team of five and presented the results.", see: Spam-Evasion }
   - { name: Team collaboration, proof: "Designed and built a cryptographic scheme with a partner.", see: CL-CPPA-VANETs }

@@ -3,4 +3,4 @@
 - { id: learning, title: Interactive learning, about: "Subjects turned into something you can click and break." }
 - { id: videos,   title: Videos, about: "Cybersecurity explained in Arabic." }
 - { id: apps,     title: Apps, about: "Software built from the ground up." }
-- { id: ideas,    title: History and ideas, about: "What I read, made visible." }
+- { id: ideas,    title: History and faith, about: "What I read and study, made visible." }

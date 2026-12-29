@@ -1,11 +1,14 @@
 ---
 layout: hub
 title: My projects
-description: "Everything Muhammad Saeed makes: cybersecurity, interactive learning, videos, apps and ideas."
+description: "Everything Muhammad Saeed makes, as a city: cybersecurity, interactive learning, videos, apps, history and faith."
 ---
 <p class="back"><a href="{{ '/' | relative_url }}">Back to the desk</a></p>
 <h1>My projects</h1>
-<nav class="jump" aria-label="Project groups">
+<p class="map-hint">Every building is something I made. Pick a district to walk in.</p>
+<div class="map-frame">{% include city.svg %}</div>
+<nav class="jump" aria-label="Districts">
+  <a href="#city" data-all hidden>Whole city</a>
   {%- for c in site.data.categories %}
   {%- assign n = site.data.projects | where: "category", c.id | size %}
   {%- if n > 0 %}
@@ -21,7 +24,7 @@ description: "Everything Muhammad Saeed makes: cybersecurity, interactive learni
   <p>{{ c.about }}</p>
   <div class="works">
     {%- for p in items %}
-    <article class="work surface-paper">
+    <article class="work surface-paper" id="{{ p.title | slugify }}" tabindex="-1">
       {% include media.html p=p %}
       <h3>{{ p.title }}</h3>
       <p>{{ p.summary }}</p>
@@ -36,3 +39,4 @@ description: "Everything Muhammad Saeed makes: cybersecurity, interactive learni
 {%- endif %}
 {%- endfor %}
 <script src="{{ '/assets/js/video.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/city.js' | relative_url }}" defer></script>

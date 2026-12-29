@@ -59,6 +59,21 @@
     - The limit we found is that adversarial training did not carry over to attacks it had not seen.
   learned: ""
   url: https://github.com/ZGxED/Spam-Evasion
+- id: ZGX-13
+  title: ImpostorHunt
+  category: security
+  folder: security
+  image: impostorhunt.webp
+  alt: The ImpostorHunt start screen, a distress signal and a Begin mission button
+  tags: [CTF, Python, Flask]
+  summary: A beginner-friendly CTF set on a spaceship. Hack your way through its rooms, collect clues and find the impostor.
+  role: Co-developer in a team of two, on challenge rooms, the final stage and the interface
+  points:
+    - Rooms cover IDOR, XSS, cookie tampering, hash cracking, log analysis and leaked source code.
+    - Includes hints, scoring and a leaderboard.
+    - Played in the browser, with a script that packs it as a Windows app.
+  learned: ""
+  url: https://github.com/DioBrandostar/Among-Us-CTF
 - id: ZGX-07
   title: Inside the Box
   category: learning
@@ -89,6 +104,47 @@
   learned: ""
   url: https://zgxed.github.io/attack-surface/
   code: https://github.com/ZGxED/attack-surface
+- id: ZGX-10
+  title: Loop Line
+  category: learning
+  folder: teaching
+  image: loop-line.webp
+  alt: The Loop Line start screen, a ring of numbered stations
+  tags: [cryptography, interactive, JavaScript]
+  summary: Cryptography calculations as a metro map. Pick a line, enter your own numbers and see every step.
+  points:
+    - Covers RSA, Diffie-Hellman, ElGamal, elliptic curves and zero-knowledge proofs.
+    - Each station has a lesson, a calculator, practice and an exam.
+  learned: ""
+  url: https://zgxed.github.io/loop-line/
+  code: https://github.com/ZGxED/loop-line
+- id: ZGX-11
+  title: One Day Online
+  category: learning
+  folder: teaching
+  image: one-day-online.webp
+  alt: The One Day Online start screen, a day told hour by hour
+  tags: [cyber law, ethics, interactive]
+  summary: Cybersecurity law and ethics, told through one normal day online, from the first web page to the last message.
+  points:
+    - Short briefs, 110 questions with reasons and 18 essays.
+    - Includes a map of where each law applies.
+  learned: ""
+  url: https://zgxed.github.io/one-day-online/
+  code: https://github.com/ZGxED/one-day-online
+- id: ZGX-12
+  title: Next Row
+  category: learning
+  folder: teaching
+  image: next-row.webp
+  alt: The Next Row start screen, with four kinds of AI question
+  tags: [artificial intelligence, interactive, JavaScript]
+  summary: Introduction to AI you can watch, try and break. See an algorithm work, then write its next row yourself.
+  points:
+    - Covers search, logic, Prolog, naive Bayes, k-means, decision trees and neural networks.
+  learned: ""
+  url: https://zgxed.github.io/next-row/
+  code: https://github.com/ZGxED/next-row
 - id: ZGX-03
   title: SQL injection from scratch
   category: videos
@@ -131,6 +187,14 @@
     - Built with Spring Boot, JPA, Thymeleaf and an H2 database.
   learned: ""
   url: "" # private repo: github.com/Dwalic/library-management
+- title: Zad al-Tariq
+  category: ideas
+  image: bina-manhaji.webp
+  alt: The Zad al-Tariq home page in Arabic, with a sunrise over mountains and a palm tree
+  summary: "An Arabic site for studying six Islamic subjects, including the Prophet’s life, creed and hadith. It uses maps, summaries, flashcards and tests."
+  learned: ""
+  url: https://zgxed.github.io/bina-manhaji/
+  code: https://github.com/ZGxED/bina-manhaji
 - title: The wheel of the state
   category: ideas
   image: five-stages.webp

@@ -77,7 +77,42 @@
 .jump { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-3); }
 .jump a { display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0 var(--space-3); background: var(--paper); color: var(--ink); text-decoration: none; box-shadow: 1px 2px 3px rgb(12 5 1 / 0.5); }
 .jump a:hover { background: var(--amber); }
-.group { margin-top: var(--space-16); scroll-margin-top: var(--space-4); }
+.jump a[aria-current] { background: var(--amber); font-weight: 600; }
+.map-hint { font-size: 1.25rem; }
+
+/* The city. Colours are the ones of the small map on the desk. */
+.map-frame { margin: var(--space-6) 0 var(--space-4); filter: drop-shadow(5px 9px 9px rgb(12 5 1 / 0.6)); }
+.city { display: block; width: 100%; height: auto; }
+.city a { cursor: pointer; outline: none; -webkit-tap-highlight-color: transparent; }
+.city text { font-family: var(--font-text); fill: #3B2618; text-anchor: middle; paint-order: stroke; stroke: #EFD9A8; stroke-linejoin: round; }
+.ground path { fill: #D9B779; stroke: #8A6A3C; stroke-width: 2; transition: fill var(--quick); }
+.ground text { font-size: 30px; font-weight: 600; stroke-width: 7px; }
+.ground:hover path, .ground:focus-visible path { fill: #EBCB8C; }
+.ground:focus-visible path { stroke: var(--stamp); stroke-width: 6; }
+.ground:hover text { fill: var(--stamp); }
+.scenery { pointer-events: none; }
+.place text { font-size: 15px; font-weight: 600; stroke-width: 5px; visibility: hidden; }
+.place.open text { visibility: visible; }
+.hit { fill: transparent; }
+.art { stroke: #3B2618; stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; transition: transform var(--quick); }
+.place:hover .art, .place:focus-visible .art { transform: translateY(-5px) scale(1.08); }
+.place:focus-visible .hit { stroke: var(--stamp); stroke-width: 3; }
+.inside .district:not(.open) text { visibility: hidden; }
+.inside .place:not(.open) { opacity: 0.45; }
+.wall { fill: #F3E4BF; } .white { fill: #FBF5E6; } .red { fill: #A3322B; } .teal { fill: #4F7A78; } .ochre { fill: #C98A3C; } .gold { fill: #E9C867; }
+.blue { fill: #31465A; } .steel { fill: #9C978B; } .dark { fill: #2B2926; } .wood { fill: #7A5533; } .leaf { fill: #5F7F4E; } .grass { fill: #A9B07A; }
+.line, .open:where(circle, ellipse, path), .track, .grid { fill: none; }
+.track { stroke: #E9C867; stroke-width: 3; } .grid { stroke: #7F97AD; stroke-width: 1; }
+@media (max-width: 39.99rem) {
+  .map-frame { margin-inline: calc(-1 * var(--space-3)); }
+  .ground text { font-size: 38px; stroke-width: 9px; }
+  .inside .ground text { font-size: 30px; }
+  .place text { font-size: 20px; }
+}
+
+.work:focus { outline: 4px solid var(--amber); outline-offset: 4px; }
+.group[hidden] { display: none; }
+.group { margin-top: var(--space-12); scroll-margin-top: var(--space-4); }
 .group h2 { margin: 0 0 var(--space-1); }
 .group > p { color: var(--text-soft); }
 .works { display: grid; gap: var(--space-8); margin-top: var(--space-6); align-items: start; }
@@ -95,7 +130,7 @@
   .name p { font-size: 1rem; }
   .name .slogan { font-size: 1.35rem; }
   .me { left: 80%; top: 0; width: 14.5%; max-width: none; padding: 8px 8px 28px; }
-  .findme { left: 0; top: 25%; width: 25%; }
+  .findme { left: 0; top: 28%; width: 25%; }
   .laptop { left: 31%; top: 2%; width: 39%; max-width: none; }
   .notebook { left: 30%; top: 62%; width: 26%; }
   .cup { left: 7%; top: 79%; width: 12%; }
@@ -106,4 +141,4 @@
   .board { margin-top: var(--space-8); padding: var(--space-6); }
 }
 /* Not enough desk for the cup here: it would cover the links. */
-@media (min-width: 60rem) and (max-width: 77rem) { .cup { display: none; } .findme { top: 30%; } }
+@media (min-width: 60rem) and (max-width: 77rem) { .cup { display: none; } .findme { top: 35%; } }

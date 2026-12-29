@@ -1,0 +1,33 @@
+{%- comment %} One drawing per place. Doorstep at 0,0, about 100 wide and 90 high. {% endcomment -%}
+{%- case include.art -%}
+{%- when "vault" -%}
+<path class="wall" d="M-46 0v-58h92V0z"/><path class="red" d="M-54-58L0-88l54 30z"/><circle class="steel" cy="-28" r="21"/><circle class="dark" cy="-28" r="14"/><path class="steel" d="M14-44l22-6v44l-22-6z"/><circle class="gold" cx="25" cy="-28" r="4"/>
+{%- when "gate" -%}
+<path class="wall" d="M-52 0v-66h20V0zM32 0v-66h20V0z"/><path class="teal" d="M-58-66h116v-16H-58z"/><path class="line" d="M-14-46a20 20 0 0 1 28 0M-8-38a11 11 0 0 1 16 0"/><path class="red" d="M-24-6v-10l8-2 6-10h20l6 10 8 2v10z"/><circle class="dark" cx="-13" cy="-5" r="5"/><circle class="dark" cx="13" cy="-5" r="5"/>
+{%- when "station" -%}
+<path class="wall" d="M-52-14v-22l14-10h76l14 10v22L38-4h-76z"/><path class="steel" d="M-30-46v-20h60v20z"/><path class="red" d="M-22-66q22-24 44 0z"/><circle class="blue" cx="-26" cy="-25" r="9"/><circle class="gold" cy="-25" r="9"/><circle class="blue" cx="26" cy="-25" r="9"/><path class="line" d="M0-78v-14M-8-92h16M-28-4v4M28-4v4M-36 0h16M20 0h16"/>
+{%- when "post" -%}
+<path class="wall" d="M-44 0v-54h88V0z"/><path class="ochre" d="M-50-54h100l-12-20h-76z"/><path class="white" d="M-24-46h48v28h-48z"/><path class="line" d="M-24-46L0-28l24-18"/><path class="dark" d="M-8 0v-12H8V0z"/><path class="line" d="M34-74v-20"/><path class="red" d="M34-94h18l-5 6 5 6H34z"/>
+{%- when "wheel" -%}
+<path class="wood" d="M-10 0l8-46h4l8 46z"/><circle class="open" cy="-46" r="40"/><circle class="open" cy="-46" r="30"/><path class="line" d="M0-86v80M-40-46h80M-28-74l56 56M28-74l-56 56"/><path class="ochre" d="M-6-92H6v10H-6zM-6-10H6V0H-6zM-46-52h10v12h-10zM36-52h10v12H36zM-36-80h12v10h-12zM24-80h12v10H24zM-36-22h12v10h-12zM24-22h12v10H24z"/><circle class="gold" cy="-46" r="6"/>
+{%- when "mosque" -%}
+<path class="wall" d="M-44 0v-40h74V0z"/><path class="teal" d="M-32-40q-4-30 25-42 29 12 25 42z"/><path class="line" d="M-7-82v-10"/><path class="dark" d="M-15 0v-18q0-10 8-14 8 4 8 14V0z"/><path class="wall" d="M34 0v-84h14V0z"/><path class="wall" d="M30-66h22v6H30z"/><path class="teal" d="M34-84q0-10 7-15 7 5 7 15z"/><path class="line" d="M-62 0q4-22-1-42"/><path class="leaf" d="M-63-42q-16-8-22 6 12-4 22-6zM-63-42q16-8 20 6-11-4-20-6zM-63-42q-10-16-20-12 8 8 20 12zM-63-42q8-16 18-12-7 8-18 12z"/>
+{%- when "cinema" -%}
+<path class="wall" d="M-48 0v-66h96V0z"/><path class="red" d="M-56-66h112v-18H-56z"/><path class="dark" d="M-32-54h64v32h-64z"/><path class="gold" d="M-7-47v18L9-38z"/><path class="line" d="M-46-75h92" stroke-dasharray="1 8"/><path class="dark" d="M-10 0v-14h20V0z"/>
+{%- when "signpost" -%}
+<path class="grass" d="M-46 0q46-24 92 0z"/><path class="wood" d="M-4-6v-80h8v80z"/><path class="red" d="M-34-84h50l12 9-12 9h-50z"/><path class="teal" d="M34-62h-50l-12 9 12 9h50z"/><path class="ochre" d="M-30-40h46l12 9-12 9h-46z"/>
+{%- when "stall" -%}
+<path class="wood" d="M-42 0v-52h6V0zM36 0v-52h6V0z"/><path class="wall" d="M-42-24h84V0h-84z"/><path class="white" d="M-52-50l12-26h80l12 26z"/><path class="leaf" d="M-52-50l12-26h16l-5 26zM-6-50l1-26H11l1 26zM34-50l-7-26h13l12 26z"/><circle class="red" cx="-22" cy="-29" r="6"/><circle class="gold" cx="-6" cy="-29" r="6"/><circle class="red" cx="10" cy="-29" r="6"/><circle class="gold" cx="25" cy="-29" r="6"/>
+{%- when "library" -%}
+<path class="wall" d="M-48 0v-10h96V0zM-48-62h96v-10h-96z"/><path class="red" d="M-42-10v-52h16v52z"/><path class="teal" d="M-26-10v-46h13v46z"/><path class="gold" d="M-13-10v-52H3v52z"/><path class="blue" d="M3-10v-42h13v42z"/><path class="red" d="M16-10v-52h13v52z"/><path class="ochre" d="M29-10v-47h13v47z"/><path class="ochre" d="M-54-72L0-90l54 18z"/>
+{%- when "box" -%}
+<path class="steel" d="M-42-14v-48L0-44V4z"/><path class="wall" d="M42-14v-48L0-44V4z"/><path class="ochre" d="M-42-62L0-80l42 18L0-44z"/><path class="leaf" d="M-19-62L0-70l19 8L0-54z"/><path class="line" d="M10-30l22-9M10-20l22-9M10-10l22-9"/><circle class="gold" cx="-21" cy="-30" r="8"/>
+{%- when "tower" -%}
+<path class="blue" d="M-26 0v-74h52V0z"/><path class="grid" d="M-13 0v-74M0 0v-74M13 0v-74M-26-15h52M-26-30h52M-26-45h52M-26-60h52"/><path class="gold" d="M-13-45H0v15h-13zM13-60h13v15H13z"/><path class="wall" d="M-32-74h64v-8h-64z"/><path class="blue" d="M26 0v-40h22V0zM-48 0v-28h22V0z"/>
+{%- when "observatory" -%}
+<path class="wall" d="M-40 0v-38h80V0z"/><path class="steel" d="M-36-38a36 36 0 0 1 72 0z"/><path class="dark" d="M-4-73l10-1 6 36H0z"/><path class="ochre" d="M2-58l34-26 7 9-34 26z"/><path class="line" d="M-28-24h20M-28-12h20"/><circle class="gold" cx="8" cy="-24" r="4"/><circle class="gold" cx="20" cy="-24" r="4"/><circle class="gold" cx="8" cy="-12" r="4"/><path class="open" d="M16-16h8v8h-8z"/>
+{%- when "metro" -%}
+<ellipse class="open" cy="-34" rx="54" ry="34" style="stroke-width:7"/><ellipse class="track" cy="-34" rx="54" ry="34"/><circle class="white" cy="-68" r="6"/><circle class="white" cx="54" cy="-34" r="6"/><circle class="white" cx="-54" cy="-34" r="6"/><circle class="gold" cx="38" cy="-10" r="7"/><circle class="white" cx="-38" cy="-10" r="6"/><path class="teal" d="M-20-22v-22q0-8 8-8h24q8 0 8 8v22z"/><path class="white" d="M-14-46h28v12h-28z"/>
+{%- when "court" -%}
+<path class="wall" d="M-52 0v-8H52V0zM-46-8v-6h92v6z"/><path class="white" d="M-40-14v-32h12v32zM-17-14v-32H-5v32zM5-14v-32h12v32zM28-14v-32h12v32z"/><path class="wall" d="M-48-46v-8h96v8z"/><path class="ochre" d="M-54-54L0-88l54 34z"/><circle class="white" cy="-67" r="10"/><path class="line" d="M0-73v6h5"/>
+{%- endcase -%}

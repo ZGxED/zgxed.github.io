@@ -1,0 +1,46 @@
+# The map on /projects/. 1200 wide, 720 high.
+# view:  what the map shows when that district is opened: x y width height (keep 5:3)
+# label: where the district's name stands
+# places: title must match projects.yml. art is a drawing in _includes/city-art.svg,
+#         x y is the middle of its doorstep, name is the short sign under it.
+# A project that is not here still shows in the list under the map.
+- id: security
+  view: 28 84 560 336
+  label: 300 134
+  ground: "M62 206l52-52 150 14 90-16 150 20 46 62-14 104-84 48-170-10-130 16-78-62z"
+  places:
+    - { title: AuthVault, name: AuthVault, art: vault, x: 134, y: 280 }
+    - { title: CL-CPPA-VANETs, name: CL-CPPA, art: gate, x: 246, y: 346 }
+    - { title: Spam-Evasion, name: Spam-Evasion, art: post, x: 358, y: 272 }
+    - { title: ImpostorHunt, name: ImpostorHunt, art: station, x: 470, y: 342 }
+- id: ideas
+  view: 660 70 500 300
+  label: 930 128
+  ground: "M690 200l70-60 150 14 130-26 104 50 14 84-70 58-190 4-160-14-54-50z"
+  places:
+    - { title: The wheel of the state, name: The wheel of the state, art: wheel, x: 764, y: 296 }
+    - { title: Zad al-Tariq, name: Zad al-Tariq, art: mosque, x: 985, y: 290 }
+- id: videos
+  view: 0 416 500 300
+  label: 178 494
+  ground: "M50 520l90-26 130 10 40 50-6 96-70 38-140-6-54-60z"
+  places:
+    - { title: SQL injection from scratch, name: SQL injection, art: cinema, x: 118, y: 636 }
+    - { title: Cybersecurity roadmap from zero, name: Roadmap, art: signpost, x: 244, y: 636 }
+- id: apps
+  view: 214 416 500 300
+  label: 470 494
+  ground: "M346 530l70-34 130 6 50 60-10 86-80 40-120-8-50-56z"
+  places:
+    - { title: Qadiyati, name: Qadiyati, art: stall, x: 406, y: 636 }
+    - { title: Library management system, name: Library, art: library, x: 526, y: 636 }
+- id: learning
+  view: 680 372 540 324
+  label: 965 408
+  ground: "M752 454l96-34 180 6 124-4 30 92-10 130-84 50-190-4-108 6-40-104z"
+  places:
+    - { title: Inside the Box, name: Inside the Box, art: box, x: 818, y: 524 }
+    - { title: Attack Surface, name: Attack Surface, art: tower, x: 960, y: 524 }
+    - { title: Next Row, name: Next Row, art: observatory, x: 1110, y: 524 }
+    - { title: Loop Line, name: Loop Line, art: metro, x: 880, y: 660 }
+    - { title: One Day Online, name: One Day Online, art: court, x: 1050, y: 660 }
