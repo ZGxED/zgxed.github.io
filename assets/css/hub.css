@@ -111,15 +111,9 @@
 .spread { display: grid; max-width: 62rem; margin: var(--space-8) auto 0; padding: 10px; background: #6B2A22; border-radius: 8px; box-shadow: 8px 14px 28px rgb(12 5 1 / 0.5); }
 .leaf { min-height: 19rem; padding: var(--space-8) var(--space-6); color: var(--ink); background: repeating-linear-gradient(transparent 0 2.35rem, #D9CBA9 2.35rem calc(2.35rem + 1px)), #F7EFDC; }
 .leaf + .leaf { border-top: 1px solid #B9A888; }
-.leaf h1, .leaf h2 { margin: 0; font-size: 1.25rem; font-weight: 600; letter-spacing: 0; }
-.leaf .ink { width: fit-content; margin: var(--space-8) 0 var(--space-6); padding: 0 0.15em; font-size: clamp(2.6rem, 6vw, 4rem); line-height: 1.4; font-style: italic; color: #1F2F55; }
-.leaf .ink:lang(ar) { font-family: "Aref Ruqaa", var(--font-arabic); font-style: normal; line-height: 1.6; margin-top: var(--space-6); }
-@media (prefers-reduced-motion: no-preference) {
-  .ink { animation: write 1.6s 500ms both linear; }
-  .ink:lang(ar) { animation: write-ar 1.2s 2.2s both linear; }
-}
-@keyframes write { from { clip-path: inset(-20% 100% -20% 0); } to { clip-path: inset(-20% 0 -20% 0); } }
-@keyframes write-ar { from { clip-path: inset(-20% 0 -20% 100%); } to { clip-path: inset(-20% 0 -20% 0); } }
+.leaf h1, .leaf p { margin: 0; font-size: 1.35rem; font-weight: 400; line-height: 1.6; letter-spacing: 0; color: #1F2F55; }
+.leaf h1 { font-style: italic; }
+.leaf p:lang(ar) { font-family: "Aref Ruqaa", var(--font-arabic); font-size: 1.6rem; }
 @media (min-width: 48rem) {
   .spread { grid-template-columns: 1fr 1fr; }
   .leaf { min-height: 30rem; padding: var(--space-12) var(--space-8); }
