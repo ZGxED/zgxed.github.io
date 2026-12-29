@@ -2,7 +2,7 @@
 layout: hub
 lang: ar
 title: رسالة إلى أمي الحبيبة
-description: توفيت أمي الغالية ليلة النصف من شعبان ١٤٤٢ هـ. كتبتُ لها هذه الرسالة، فادعُ لها.
+description: توفيت أمي ليلة النصف من شعبان ١٤٤٢ هـ. ادعوا لها بالرحمة.
 ---
 {%- assign m = site.data.mother %}
 <p class="back"><a href="{{ '/' | relative_url }}">العودة إلى المكتب</a></p>
@@ -18,22 +18,22 @@ description: توفيت أمي الغالية ليلة النصف من شعبا�
         <svg class="stamp" viewBox="0 0 100 124"><path d="M4 4h92v116H4z" fill="#FBF5E6" stroke="#FBF5E6" stroke-width="7" stroke-dasharray="0 9.050" stroke-linecap="round"/><path d="M11 11h78v102H11z" fill="#22344A"/><circle cx="50" cy="44" r="21" fill="#F6E7BE"/><path d="M36 32a21 21 0 0 0 1 28 23 23 0 0 1-1-28z" fill="#22344A" opacity=".55"/><g fill="#E3D3A6"><circle cx="43" cy="38" r="3"/><circle cx="56" cy="51" r="4"/><circle cx="57" cy="36" r="2"/></g><path d="M11 113V95h10v-6q0-9 10-13 10 4 10 13v6h8V72h2l3-7 3 7h2v23h9v-8h12v8h9v18z" fill="#101B28"/></svg>
         <svg class="postmark" viewBox="0 0 150 150"><g fill="none" stroke="currentColor" stroke-width="2.500"><circle cx="75" cy="75" r="68"/><circle cx="75" cy="75" r="60"/></g><g fill="currentColor" text-anchor="middle"><text x="75" y="52">ليلة النصف</text><text x="75" y="76">من شعبان ١٤٤٢</text><text x="75" y="103">٢٧ مارس ٢٠٢١</text></g></svg>
       </div>
-      <p class="intro">توفيت أمي الغالية{% if m.name != "" %} {{ m.name }}{% endif %} ليلة النصف من شعبان ١٤٤٢، ٢٧ مارس ٢٠٢١. كتبتُ لها هذه الرسالة، فإن قرأتها فادعُ لها بالرحمة.</p>
-      <p class="intro" lang="en" dir="ltr">My beloved mother passed away on the night of mid-Sha‘ban 1442, 27 March 2021. I wrote her this letter. If you read it, please pray for her.</p>
+      <p class="intro">توفيت أمي{% if m.name != "" %} {{ m.name }}{% endif %} ليلة النصف من شعبان ١٤٤٢، ٢٧ مارس ٢٠٢١. ادعوا لها بالرحمة.</p>
+      <p class="intro" lang="en" dir="ltr">My mother passed away on 27 March 2021, the night of mid-Sha‘ban 1442. Please pray for her.</p>
     </header>
     <div class="hand">
       <h1 tabindex="-1">أمي الحبيبة،</h1>
-      <p>على هذا المكتب كل ما صنعته، وأتمنى لو أنكِ رأيتِه.</p>
+      <p>اشتقتُ إليكِ.</p>
+      <p>ليتكِ حضرتِ فنظرتِ، ورأيتِ ما صنعتُ فسُرِرتِ.</p>
       {%- if m.memory != "" %}
       <p>{{ m.memory }}</p>
       {%- endif %}
-      <p>رحلتِ في ليلة كاد قمرها أن يكتمل، وانكسر في قلبي شيء لا يجبره إلا الله.</p>
-      <p>أحبكِ، ولا أملك لكِ اليوم إلا الدعاء. وهذه أدعية دعا بها النبي ﷺ، أدعو بها لكِ.</p>
+      <p>رحمكِ الله وغفر لكِ، وجمعني بكِ في الجنة.</p>
     </div>
     <div class="mend">
       <div class="mend-heart">
         {% include heart.svg id="mend" %}
-        <p class="mend-say" aria-live="polite">كل آمين منك تجبر كسرًا في هذا القلب. <span lang="en" dir="ltr">Every ameen from you mends a crack in this heart.</span></p>
+        <p class="mend-say" aria-live="polite">أمِّنوا على الدعاء لها. <span lang="en" dir="ltr">Please say ameen for her.</span></p>
       </div>
       <ol class="duas">
         {%- for d in m.duas %}
