@@ -24,6 +24,7 @@
 .notebook { --tilt: -4deg; }
 .map { --tilt: 4deg; }
 .cards { --tilt: -2deg; }
+.books svg { width: 82%; margin-inline: auto; }
 .mother-letter { --tilt: -5deg; }
 .sealed-letter { display: block; position: relative; }
 .thing .heart { position: absolute; left: 33%; top: 34%; width: 34%; }
@@ -34,8 +35,7 @@
 .seams .gold { stroke-dashoffset: 0; opacity: 1; }
 /* On her nights the seal glows, see mother.js. */
 .lit .heart { filter: drop-shadow(0 0 8px rgb(255 205 110 / 0.95)) drop-shadow(0 0 26px rgb(255 185 80 / 0.8)); }
-.desk > .cup { grid-column: 1 / -1; }
-.cup { width: 31%; margin-inline: auto; }
+.cup { width: 62%; margin-inline: auto; }
 .tag {
   display: inline-block; position: relative;
   margin-top: var(--space-3); padding: var(--space-1) var(--space-3);
@@ -107,14 +107,14 @@
 .peek:hover .peek-things > span, .peek:focus-visible .peek-things > span { transform: translateY(-0.8rem); }
 @media (max-width: 47.99rem) { .peek-things { margin-inline: calc(-1 * var(--space-4)); } .peek-cards { display: none; } .peek-laptop { left: -2rem; margin: 0; width: 17rem; } .peek-cup { right: 1rem; width: 6.5rem; } }
 
-/* The bookshelf. Books wrap onto as many shelves as they need. The last one runs
-   off the right edge of the screen with untitled books: there are more. */
-body:has(.shelf) { overflow-x: clip; }
-.shelf { margin-top: var(--space-16); --row: 21.5rem; --board: 16px; --gap: 1.5rem; }
-.shelf h2 { margin: 0 0 var(--space-4); font-size: 1.25rem; }
-.shelf ul { display: flex; flex-wrap: wrap; gap: var(--gap) 3px; max-width: none; margin: 0 calc(50% - 50vw) 0 0; padding: 0 0 0 var(--space-2); list-style: none;
-  background: repeating-linear-gradient(transparent 0 var(--row), #7A4E2C var(--row) calc(var(--row) + 2px), #6E4526 calc(var(--row) + 2px) calc(var(--row) + var(--board)), rgb(12 5 1 / 0.45) calc(var(--row) + var(--board)), transparent calc(var(--row) + var(--board) + var(--gap))); }
-.shelf li { display: flex; align-items: flex-end; height: calc(var(--row) + var(--board)); padding-bottom: var(--board); }
+/* The bookcase at /books/. Books wrap onto as many shelves as they need, and the
+   last shelf fades into untitled books: there are more. */
+.shelf { max-width: 47rem; margin: 0 auto; --row: 22.5rem; --board: 16px; }
+.shelf h1 { margin: 0 0 var(--space-4); }
+.shelf ul { display: flex; flex-wrap: wrap; gap: var(--gap) 3px; --gap: 1.25rem; max-width: none; margin: 0; padding: 0 var(--space-2); list-style: none;
+  border: 16px solid #6E4526; border-bottom-width: 0; outline: 2px solid #3A2110; box-shadow: inset 0 14px 22px rgb(0 0 0 / 0.55), inset 14px 0 18px -8px rgb(0 0 0 / 0.5), inset -14px 0 18px -8px rgb(0 0 0 / 0.5), 8px 16px 28px rgb(12 5 1 / 0.6);
+  background: repeating-linear-gradient(transparent 0 var(--row), #8A5A34 var(--row) calc(var(--row) + 2px), #6E4526 calc(var(--row) + 2px) calc(var(--row) + var(--board)), rgb(0 0 0 / 0.5) calc(var(--row) + var(--board)), transparent calc(var(--row) + var(--board) + var(--gap))), #21130B; padding-top: 0; }
+.shelf li { display: flex; align-items: flex-end; height: calc(var(--row) + var(--board)); padding: 1rem 0 var(--board); }
 .shelf .more { flex: 1 1 5rem; min-width: 0; overflow: hidden; gap: 3px; -webkit-mask: linear-gradient(90deg, rgb(0 0 0 / 0.9), rgb(0 0 0 / 0.25)); mask: linear-gradient(90deg, rgb(0 0 0 / 0.9), rgb(0 0 0 / 0.25)); }
 .more .book { flex: none; }
 .book { width: calc(var(--w) * 1.5rem + 0.9rem); height: var(--h); display: flex; justify-content: space-between; align-items: center; gap: var(--space-2); writing-mode: vertical-rl; padding: 1.4rem 0; white-space: nowrap; color: #F6E9CC; font-size: 1rem; line-height: 1.2; border-radius: 3px 3px 0 0;
@@ -126,13 +126,12 @@ li:not(.more) > .book:hover { transform: translateY(-10px); }
 .book-author { font-size: 0.8rem; }
 .shelf .book-author:lang(ar) { font-size: 1.05rem; line-height: 1.2; }
 @media (max-width: 39.99rem) {
-  .shelf { --row: 18.5rem; --board: 12px; }
+  .shelf { --row: 19.5rem; --board: 12px; }
   .book { width: calc(var(--w) * 1.05rem + 0.85rem); font-size: 0.85rem; }
   .book-author { font-size: 0.72rem; }
   .shelf .book-title:lang(ar) { font-size: 1.2rem; }
   .shelf .book-author:lang(ar) { font-size: 0.95rem; }
 }
-@media (min-width: 60rem) { .shelf { margin-top: max(4rem, 43rem - 48.6vw); } } /* the Find me card hangs below a small desk */
 
 /* The empty notebook at /writing/, until the first essay. */
 .spread { display: grid; max-width: 62rem; margin: var(--space-8) auto 0; padding: 10px; background: #6B2A22; border-radius: 8px; box-shadow: 8px 14px 28px rgb(12 5 1 / 0.5); }
@@ -284,11 +283,13 @@ li:not(.more) > .book:hover { transform: translateY(-10px); }
   .me { left: 80%; top: 0; width: 14.5%; max-width: none; padding: 8px 8px 28px; }
   .findme { left: 0; top: 35%; width: 25%; }
   .laptop { left: 31%; top: 2%; width: 39%; max-width: none; }
-  .notebook { left: 30%; top: 65%; width: 23%; }
+  .notebook { left: 29%; top: 65%; width: 20%; }
   .cup { left: 7%; top: 85%; width: 11%; }
   .map { left: 74%; top: 40%; width: 25%; }
-  .cards { left: 54%; top: 65%; width: 19%; }
-  .mother-letter { left: 78%; top: 74%; width: 19%; }
+  .cards { left: 50%; top: 65.5%; width: 15.5%; }
+  .books { left: 66.5%; top: 73%; width: 11%; }
+  .books svg { width: 100%; }
+  .mother-letter { left: 80%; top: 74%; width: 18%; }
   .board { margin-top: var(--space-8); padding: var(--space-6); }
 }
 /* Not enough desk for the cup here: it would cover the links. */
