@@ -3,6 +3,7 @@
 .name h1 { font-size: clamp(2rem, 1.2rem + 3.6vw, 3.75rem); }
 .name p { margin: 0; line-height: 1.4; }
 .name .slogan { color: var(--amber); font-size: 1.1rem; font-style: italic; margin-bottom: var(--space-2); }
+.name .who { margin-bottom: var(--space-2); font-size: 1.15rem; font-weight: 600; text-wrap: balance; }
 .me { max-width: 12rem; justify-self: end; padding: 6px 6px 20px; background: #FBF5E6; rotate: 3deg; box-shadow: 3px 5px 8px rgb(12 5 1 / 0.6); }
 .me img { display: block; width: 100%; height: auto; }
 
@@ -218,10 +219,10 @@
   .name p { font-size: 1rem; }
   .name .slogan { font-size: 1.35rem; }
   .me { left: 80%; top: 0; width: 14.5%; max-width: none; padding: 8px 8px 28px; }
-  .findme { left: 0; top: 28%; width: 25%; }
+  .findme { left: 0; top: 35%; width: 25%; }
   .laptop { left: 31%; top: 2%; width: 39%; max-width: none; }
   .notebook { left: 30%; top: 62%; width: 26%; }
-  .cup { left: 7%; top: 79%; width: 12%; }
+  .cup { left: 7%; top: 85%; width: 11%; }
   .map { left: 74%; top: 32%; width: 25%; }
   .cards { left: 70%; top: 66%; width: 23%; }
   .mother-letter { left: 56%; top: 74%; width: 13%; }
@@ -231,4 +232,4 @@
   .board { margin-top: var(--space-8); padding: var(--space-6); }
 }
 /* Not enough desk for the cup here: it would cover the links. */
-@media (min-width: 60rem) and (max-width: 77rem) { .cup { display: none; } .findme { top: 35%; } }
+@media (min-width: 60rem) and (max-width: 84rem) { .cup { display: none; } .findme { top: 49%; } }
