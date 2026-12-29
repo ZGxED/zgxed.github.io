@@ -1,24 +1,14 @@
 ---
 layout: base
 section: report
-intro: true
 surface: desk
 ---
-{% include intro.html %}
+{%- if page.intro %}{% include intro.html %}{% endif %}
+{% include tabs.html %}
 <div class="sheet surface-paper">
-  <header class="report-bar">
-    <p>CONFIDENTIAL — subject: zgxed</p>
-    {% include cv.html %}
-  </header>
-  <div class="report-body">
-    <details class="toc-small">
-      <summary>Contents</summary>
-      <nav aria-label="Contents">{% include toc.html %}</nav>
-    </details>
-    <nav class="toc-side" aria-label="Contents">{% include toc.html %}</nav>
-    <main id="main">
-      {{ content }}
-    </main>
-  </div>
+  <main id="main">
+    {{ content }}
+  </main>
+  {% include turn.html %}
 </div>
 <script src="{{ '/assets/js/video.js' | relative_url }}" defer></script>

@@ -1,0 +1,7 @@
+# The big lines on the front of the report. Each one opens its proof,
+# so only list what a page on this site can back up.
+- { role: Web pentester,          proof: "eWPTX certified",                      url: /zgxed/certificates/ }
+- { role: CTF player,             proof: "CyberTalents, GlacierCTF",             url: /zgxed/writeups/ }
+- { role: Junior pentester,       proof: "Working on CPTS, eMAPT and malware analysis", url: "/zgxed/certificates/#in-progress" }
+- { role: Offensive AI research,  proof: "Fooling spam filters, then fixing them", url: "/zgxed/security/#spam-evasion" }
+- { role: Security teacher,       proof: "Lessons in Arabic on YouTube",         url: /zgxed/teaching/ }

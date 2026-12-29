@@ -1,0 +1,13 @@
+---
+layout: report
+tab: certificates
+title: Certificates
+description: Certificates and practice of Muhammad Saeed (ZGxED).
+permalink: /zgxed/certificates/
+---
+<h1>Certificates</h1>
+  <dl class="subject">
+    {%- for c in site.data.credentials %}
+    <div id="{{ c.group | slugify }}"><dt>{{ c.group }}</dt>{% for i in c["items"] %}<dd>{% if i.url and i.url != "" %}<a href="{{ i.url }}">{{ i.name }}</a>{% else %}{{ i.name }}{% if i.needs_proof and site.launched != true %} <span class="pending">certificate pending</span>{% endif %}{% endif %}</dd>{% endfor %}</div>
+    {%- endfor %}
+  </dl>

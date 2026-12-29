@@ -1,0 +1,2 @@
+{%- assign ref = site.data.projects | where: "title", include.title | first -%}
+{%- if ref and ref.folder -%}<a href="{{ '/zgxed/' | append: ref.folder | append: '/' | relative_url }}#{{ ref.title | slugify }}">{{ ref.title }}</a>{%- else -%}{{ include.title }}{%- endif -%}

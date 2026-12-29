@@ -1,0 +1,24 @@
+{%- comment %} Previous and next page, worked out from the tabs or the folders. {% endcomment -%}
+{%- assign prev = nil %}{% assign next = nil %}{% assign found = false %}
+{%- if page.folder %}
+  {%- assign prev_url = '/zgxed/work/' %}{% assign prev_title = 'All work' %}
+  {%- assign next_url = '/zgxed/skills/' %}{% assign next_title = 'Skills' %}
+  {%- for f in site.data.folders %}
+    {%- if found %}{% assign next_url = '/zgxed/' | append: f.id | append: '/' %}{% assign next_title = f.title %}{% break %}{% endif %}
+    {%- if f.id == page.folder %}{% assign found = true %}{% endif %}
+  {%- endfor %}
+{%- else %}
+  {%- assign prev_url = nil %}{% assign next_url = nil %}
+  {%- for t in site.data.report_pages %}
+    {%- if found %}{% assign next_url = t.url %}{% assign next_title = t.title %}{% break %}{% endif %}
+    {%- if t.id == page.tab %}{% assign found = true %}{% else %}{% assign prev_url = t.url %}{% assign prev_title = t.title %}{% endif %}
+  {%- endfor %}
+{%- endif %}
+<nav class="turn" aria-label="Turn the page">
+  {%- if prev_url %}
+  <a class="turn-back" href="{{ prev_url | relative_url }}"><span>Back</span> {{ prev_title }}</a>
+  {%- endif %}
+  {%- if next_url %}
+  <a class="turn-next" href="{{ next_url | relative_url }}"><span>Next page</span> {{ next_title }}</a>
+  {%- endif %}
+</nav>

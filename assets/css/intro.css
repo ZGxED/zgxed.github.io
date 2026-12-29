@@ -1,6 +1,7 @@
 /* Total 2.4s: lines 0 to 1.25s, glitch 1.25 to 1.45s, paper 1.45 to 2.4s. */
 .intro { display: none; }
 .zgxing { overflow: hidden; }
+.zgxing body { height: 100vh; height: 100svh; overflow: hidden; } /* the waiting paper must not widen the page on phones */
 .zgxing .intro { display: grid; place-items: center; position: fixed; inset: 0; z-index: 5; padding: var(--space-4); }
 .intro-laptop { width: min(100%, 40rem); animation: leave 0.5s 1.6s ease-in forwards; }
 .intro-screen {
@@ -27,7 +28,7 @@
   font: 400 1rem var(--font-text); color: var(--ink); background: var(--paper); border: 0; cursor: pointer;
 }
 .zgxing .sheet { transform-origin: 50% 0; position: relative; z-index: 6; animation: arrive 0.95s 1.45s cubic-bezier(0.16, 0.9, 0.3, 1) both; }
-.zgxing .report-bar { visibility: hidden; }
+.zgxing .tabs { visibility: hidden; }
 
 @keyframes print { to { opacity: 1; } }
 @keyframes type { to { width: 31ch; } }

@@ -1,33 +1,19 @@
 ---
-layout: base
-section: report
-surface: desk
+layout: report
 ---
 {%- assign folder = site.data.folders | where: "id", page.folder | first %}
 {%- assign items = site.data.projects | where: "folder", page.folder %}
-<div class="sheet surface-paper">
-  <header class="report-bar">
-    <p>CONFIDENTIAL — subject: zgxed</p>
-    {% include cv.html %}
-  </header>
-  <div class="report-body">
-    <nav class="tabs" aria-label="Report folders">
-      <a href="{{ '/zgxed/' | relative_url }}">Overview</a>
-      {%- for f in site.data.folders %}
-      {%- assign n = site.data.projects | where: "folder", f.id | size %}
-      {%- if n > 0 %}
-      <a href="{{ '/zgxed/' | append: f.id | append: '/' | relative_url }}"{% if f.id == page.folder %} aria-current="page"{% endif %}>{{ f.title }}</a>
-      {%- endif %}
-      {%- endfor %}
-    </nav>
-    <main id="main">
-      <h1>{{ folder.title }}</h1>
-      <p class="lead">{{ folder.about }}</p>
-      {%- for p in items %}
-      {% include finding.html p=p %}
-      {%- endfor %}
-      {{ content }}
-    </main>
-  </div>
-</div>
-<script src="{{ '/assets/js/video.js' | relative_url }}" defer></script>
+<nav class="subtabs" aria-label="Work folders">
+  {%- for f in site.data.folders %}
+  {%- assign n = site.data.projects | where: "folder", f.id | size %}
+  {%- if n > 0 %}
+  <a href="{{ '/zgxed/' | append: f.id | append: '/' | relative_url }}"{% if f.id == page.folder %} aria-current="page"{% endif %}>{{ f.title }}</a>
+  {%- endif %}
+  {%- endfor %}
+</nav>
+<h1>{{ folder.title }}</h1>
+<p class="lead">{{ folder.about }}</p>
+{%- for p in items %}
+{% include finding.html p=p %}
+{%- endfor %}
+{{ content }}

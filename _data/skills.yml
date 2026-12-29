@@ -1,16 +1,17 @@
-# Skills on the report. Every item says where it was used, or it is just a claim.
-# Leave proof out only in the plain "also" list.
-soft:
-  - { name: Leadership, proof: "Led the team of five behind Spam-Evasion, and presented the results." }
-  - { name: Team collaboration, proof: "Built CL-CPPA with a partner, and co-developed the ImpostorHunt CTF platform." }
-  - { name: Communication, proof: "Teach security in Arabic on YouTube, in lessons of about an hour." }
-  - { name: Problem solving, proof: "Chained four weaknesses in AuthVault to capture all five flags." }
-  - { name: Adaptability, proof: "Moved between web security, cryptography, machine learning and mobile apps." }
+# Skills on the report. used and see hold project titles from projects.yml, and
+# become links by themselves. A name that is not there shows as plain text.
 technical:
-  - { name: Python, proof: "Spam-Evasion, ImpostorHunt" }
-  - { name: C++, proof: "CL-CPPA" }
-  - { name: JavaScript, proof: "Attack Surface, Inside the Box" }
-  - { name: PHP and MySQL, proof: "ImpostorHunt" }
-  - { name: Flutter and Firebase, proof: "Qadiyati" }
-  - { name: "ffuf, sqlmap, John the Ripper", proof: "AuthVault" }
-also: "Burp Suite, Nmap, Nuclei, Metasploit, Wireshark, Hashcat, BloodHound, Bash, Java, Kali Linux, Windows Server"
+  - { name: Python, used: [Spam-Evasion, ImpostorHunt] }
+  - { name: C++, used: [CL-CPPA-VANETs] }
+  - { name: JavaScript, used: [Attack Surface, Inside the Box] }
+  - { name: Java and Spring Boot, used: [Library management system] }
+  - { name: PHP and MySQL, used: [ImpostorHunt] }
+  - { name: Flutter and Firebase, used: [Qadiyati] }
+  - { name: "ffuf, sqlmap, John the Ripper", used: [AuthVault] }
+also: "Burp Suite, Nmap, Nuclei, Metasploit, Wireshark, Hashcat, BloodHound, Bash, Kali Linux, Windows Server"
+soft:
+  - { name: Leadership, proof: "Led a team of five and presented the results.", see: Spam-Evasion }
+  - { name: Team collaboration, proof: "Designed and built a cryptographic scheme with a partner.", see: CL-CPPA-VANETs }
+  - { name: Communication, proof: "Teach security in Arabic, in lessons of about an hour.", see: SQL injection from scratch }
+  - { name: Problem solving, proof: "Chained four weaknesses to capture all five flags.", see: AuthVault }
+  - { name: Adaptability, proof: "Moved between web security, cryptography, machine learning and mobile apps." }

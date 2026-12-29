@@ -1,0 +1,14 @@
+---
+layout: report
+tab: method
+title: Method
+description: The nine steps Muhammad Saeed (ZGxED) follows to study any vulnerability.
+permalink: /zgxed/method/
+---
+<h1>Method</h1>
+  <p class="lead">My roadmap for studying any vulnerability, in nine steps. I teach with it too: <a href="{{ '/zgxed/teaching/#sql-injection-from-scratch' | relative_url }}">see it applied to SQL injection</a>.</p>
+  <ol class="steps">
+    {%- for step in site.data.methodology %}
+    <li>{{ step }}</li>
+    {%- endfor %}
+  </ol>

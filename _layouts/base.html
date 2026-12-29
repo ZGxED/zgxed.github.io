@@ -8,7 +8,12 @@
   <meta name="robots" content="noindex">
   {%- endunless %}
   <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+  {%- if layout.section == "report" %}
+  <link rel="preload" href="{{ '/assets/fonts/barlow-condensed-600.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{ '/assets/fonts/barlow-400.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  {%- else %}
   <link rel="preload" href="{{ '/assets/fonts/literata-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  {%- endif %}
   {%- if lang == 'ar' %}
   <link rel="preload" href="{{ '/assets/fonts/amiri-arabic-400.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
   {%- endif %}
@@ -19,7 +24,10 @@
   {%- if layout.section %}
   <link rel="stylesheet" href="{{ '/assets/css/' | append: layout.section | append: '.css' | relative_url }}">
   {%- endif %}
-  {%- if layout.intro %}
+  {%- if layout.section == "report" %}
+  {% include turn-head.html %}
+  {%- endif %}
+  {%- if page.intro %}
   <link rel="stylesheet" href="{{ '/assets/css/intro.css' | relative_url }}">
   {% include intro-head.html %}
   {%- endif %}

@@ -1,0 +1,27 @@
+---
+layout: report
+tab: work
+title: Work
+description: Security projects, CTF writeups, lessons and software by Muhammad Saeed (ZGxED).
+permalink: /zgxed/work/
+---
+<h1>Work</h1>
+  <div class="featured">
+    {%- assign featured = site.data.projects | where: "featured", true %}
+    {%- for p in featured %}
+    {% include finding.html p=p brief=true %}
+    {%- endfor %}
+  </div>
+  <h2>Open a folder</h2>
+  <ul class="folders">
+    {%- for f in site.data.folders %}
+    {%- assign items = site.data.projects | where: "folder", f.id %}
+    {%- if items.size > 0 %}
+    <li><a class="folder" href="{{ '/zgxed/' | append: f.id | append: '/' | relative_url }}">
+      <span class="folder-title">{{ f.title }}</span>
+      <span class="folder-about">{{ f.about }}</span>
+      <span class="folder-count">{{ items.size }} {% if items.size == 1 %}item{% else %}items{% endif %}</span>
+    </a></li>
+    {%- endif %}
+    {%- endfor %}
+  </ul>

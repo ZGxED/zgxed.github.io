@@ -1,0 +1,11 @@
+<script>
+  // Tells the page-turn animation (report.css) which way to turn. Browsers
+  // without cross-page transitions ignore all of this and just open the page.
+  addEventListener('pagereveal', function (e) {
+    if (!e.viewTransition || !window.navigation || !navigation.activation || !navigation.activation.from) return;
+    var order = [{% for t in site.data.report_pages %}'{{ t.url | relative_url }}'{% if t.id == "work" %}{% for f in site.data.folders %}, '{{ '/zgxed/' | append: f.id | append: '/' | relative_url }}'{% endfor %}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}];
+    var from = order.indexOf(new URL(navigation.activation.from.url).pathname), to = order.indexOf(location.pathname);
+    if (from < 0 || to < 0 || from === to) return e.viewTransition.skipTransition();
+    e.viewTransition.types.add(to > from ? 'forward' : 'back');
+  });
+</script>

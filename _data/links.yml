@@ -5,5 +5,6 @@
 - { id: instagram, label: Instagram, url: "https://www.instagram.com/muhammed_saeedx", show_on: [hub] }
 - { id: youtube,   label: YouTube,   url: "https://www.youtube.com/@zgXed", show_on: [hub, report] }
 - { id: tryhackme, label: TryHackMe, url: "https://tryhackme.com/p/1zgXed1", show_on: [report] }
+- { id: hackthebox, label: Hack The Box, url: "https://app.hackthebox.com/users/3419007", show_on: [report] }
 - { id: email,     label: Email,     url: "mailto:1zgxed1@gmail.com", show_on: [hub, report] }
 - { id: discord,   label: Discord,   url: "", show_on: [] }

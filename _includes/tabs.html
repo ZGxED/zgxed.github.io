@@ -1,0 +1,7 @@
+<nav class="tabs" aria-label="Report pages">
+  {%- for t in site.data.report_pages %}
+  <a href="{{ t.url | relative_url }}"{% if t.id == page.tab %} aria-current="{% if page.folder %}true{% else %}page{% endif %}"{% endif %}>
+    {%- if t.short != t.title %}<span class="wide">{{ t.title }}</span><span class="narrow">{{ t.short }}</span>{% else %}{{ t.title }}{% endif -%}
+  </a>
+  {%- endfor %}
+</nav>

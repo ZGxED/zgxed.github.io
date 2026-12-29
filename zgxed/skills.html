@@ -1,0 +1,22 @@
+---
+layout: report
+tab: skills
+title: Skills
+description: What Muhammad Saeed (ZGxED) can do, with the project that shows it.
+permalink: /zgxed/skills/
+---
+<h1>Skills</h1>
+<p class="lead">Follow any link to see the skill at work.</p>
+<h2>Technical</h2>
+<dl class="subject skills">
+  {%- for s in site.data.skills.technical %}
+  <div><dt>{{ s.name }}</dt><dd>{% for u in s.used %}{% include project-ref.html title=u %}{% unless forloop.last %}, {% endunless %}{% endfor %}</dd></div>
+  {%- endfor %}
+  <div><dt>Also use</dt><dd>{{ site.data.skills.also }}</dd></div>
+</dl>
+<h2>Working with people</h2>
+<dl class="subject skills">
+  {%- for s in site.data.skills.soft %}
+  <div><dt>{{ s.name }}</dt><dd>{{ s.proof }}{% if s.see %} {% include project-ref.html title=s.see %}{% endif %}</dd></div>
+  {%- endfor %}
+</dl>

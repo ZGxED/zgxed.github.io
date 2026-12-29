@@ -118,6 +118,19 @@
     - Still in development.
   learned: ""
   url: https://github.com/ZGxED/qadiyati
+- id: ZGX-09
+  title: Library management system
+  category: apps
+  folder: software
+  tags: [Java, Spring Boot, Spring Security]
+  summary: A web app where members borrow and reserve books and librarians manage them. The code is in the team’s private repository.
+  role: Login, registration, roles and Spring Security, in a team of three
+  points:
+    - Members and librarians each reach only their own pages.
+    - Passwords are stored as BCrypt hashes.
+    - Built with Spring Boot, JPA, Thymeleaf and an H2 database.
+  learned: ""
+  url: "" # private repo: github.com/Dwalic/library-management
 - title: The wheel of the state
   category: ideas
   image: five-stages.webp

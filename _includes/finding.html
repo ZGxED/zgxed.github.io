@@ -1,6 +1,5 @@
-<article class="finding">
+<article class="finding"{% unless include.brief %} id="{{ include.p.title | slugify }}"{% endunless %}>
   {% include media.html p=include.p %}
-  <p class="finding-id">{{ include.p.id }}</p>
   <h3>{{ include.p.title }}</h3>
   <p>{{ include.p.summary }}</p>
   {%- unless include.brief %}

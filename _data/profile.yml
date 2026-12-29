@@ -6,3 +6,8 @@ slogan: TheCivilizedTownBoy
 # Where you write, e.g. https://yourname.substack.com
 # Once set, the journal on the desk and /writing/ both go there.
 writing_url: ""
+# The words under your titles on the report. One line per paragraph.
+bio:
+  - "I like to understand things deeply. With web applications, that means taking them apart until I know exactly why they break, then explaining how to fix them. I’m a third-year cybersecurity student at AASTMT in Cairo, eWPTX certified and in the top 2% on TryHackMe."
+  - "So far I’ve turned one forgotten backup into full admin access, led a team that fooled spam filters and then repaired them, and co-designed a way for cars to trust each other’s warnings. I also teach security in Arabic on YouTube."
+  - "Right now I’m moving into mobile pentesting and offensive AI. If you’re working on something in security, let’s talk."

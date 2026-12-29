@@ -1,0 +1,6 @@
+# The tabs of the report, in reading order. short is the label on phones.
+- { id: about,        title: About,        short: About,  url: /zgxed/ }
+- { id: work,         title: Work,         short: Work,   url: /zgxed/work/ }
+- { id: skills,       title: Skills,       short: Skills, url: /zgxed/skills/ }
+- { id: method,       title: Method,       short: Method, url: /zgxed/method/ }
+- { id: certificates, title: Certificates, short: Certs,  url: /zgxed/certificates/ }
