@@ -79,3 +79,7 @@ a:hover { text-decoration-thickness: 3px; }
 .media-video::after { content: ""; position: absolute; inset: 0; margin: auto; width: 4.5rem; height: 3.25rem; background: var(--stamp) url("../img/play.svg") center / 1.5rem no-repeat; border-radius: 0.75rem; box-shadow: 0 2px 8px rgb(0 0 0 / 0.5); }
 .media-video:hover::after { background-color: var(--ink); }
 .media.whole { object-fit: contain; background: #FFF; }
+
+.copy { min-height: 2.75rem; padding: 0 var(--space-3); border: 1px solid currentColor; background: transparent; color: inherit; font: inherit; font-size: 0.9rem; cursor: pointer; }
+.copy:hover { background: rgb(163 50 43 / 0.12); }
+.copy[hidden] { display: none; }

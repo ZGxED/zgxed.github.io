@@ -1,5 +1,10 @@
 {%- if include.link.url and include.link.url != "" -%}
+{%- if include.link.id == "email" -%}
+{%- assign address = include.link.url | remove: "mailto:" -%}
+<a href="{{ include.link.url }}">{{ address }}</a> <button class="copy" type="button" data-copy="{{ address }}" aria-label="Copy email address" hidden>Copy</button>
+{%- else -%}
 <a href="{{ include.link.url }}">{{ include.link.label }}</a>
+{%- endif -%}
 {%- else -%}
 {{ include.link.label }} <span class="pending">link pending</span>
 {%- endif -%}

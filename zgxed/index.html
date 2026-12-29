@@ -23,7 +23,7 @@ description: The offensive security portfolio of Muhammad Saeed (ZGxED), written
   <li><a class="main-action" href="{{ site.data.profile.cv | relative_url }}" download>Download CV</a></li>
   {%- endif %}
   {%- for link in site.data.links %}{% if link.show_on contains "report" and link.url != "" %}
-  <li><a href="{{ link.url }}">{{ link.label }}</a></li>
+  <li><a href="{{ link.url }}"{% if link.id == "email" %} data-copy="{{ link.url | remove: 'mailto:' }}" data-done="Address copied"{% endif %}>{{ link.label }}</a></li>
   {%- endif %}{% endfor %}
 </ul>
 <div class="bio">
