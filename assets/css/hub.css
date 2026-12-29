@@ -23,6 +23,11 @@
 .notebook { --tilt: -4deg; }
 .map { --tilt: 4deg; }
 .cards { --tilt: -2deg; }
+.lantern svg { width: 44%; margin-inline: auto; }
+/* Lit on her nights, see lantern.js. */
+.glass { opacity: 0.72; }
+.lit .glass { opacity: 1; }
+.lit .lantern-art { filter: drop-shadow(0 0 14px rgb(255 200 110 / 0.75)) drop-shadow(0 0 44px rgb(255 180 80 / 0.5)); }
 .cup { width: 62%; margin-inline: auto; }
 .tag {
   display: inline-block; position: relative;
@@ -73,6 +78,20 @@
 .pin.ayah { padding: var(--space-8) var(--space-3) var(--space-4); text-align: center; background: #1F3A34; color: #F3E9D2; font-size: 1.25rem; }
 .pin.ayah p { margin: 0 0 var(--space-1); line-height: 2; }
 .pin.ayah cite { font-style: normal; font-size: 1rem; color: #E6C27A; }
+
+/* The page for my mother. */
+.sadaqa { max-width: 44rem; margin: 0 auto; padding: var(--space-8) var(--space-6); background: #1F3A34; color: #F3E9D2; text-align: center; box-shadow: 8px 14px 28px rgb(12 5 1 / 0.45); }
+.sadaqa p { max-width: none; }
+.sadaqa .lantern-art { display: block; width: 6rem; margin: 0 auto var(--space-4); }
+.sadaqa h1 { margin-bottom: var(--space-2); }
+.sadaqa-date { color: #E6C27A; font-size: 1.2rem; }
+.sadaqa-ask { font-size: 1.35rem; margin-top: var(--space-6); }
+.sadaqa blockquote { margin: var(--space-8) 0 0; padding: var(--space-6) 0 0; border-top: 1px solid rgb(230 194 122 / 0.35); }
+.sadaqa blockquote p { margin: 0 0 var(--space-1); font-size: 1.3rem; line-height: 2.1; text-wrap: pretty; }
+.sadaqa .sadaqa-dua p { font-size: 1.6rem; }
+.sadaqa footer { color: #E6C27A; font-size: 1rem; }
+.sadaqa-next { margin-top: var(--space-8); padding-top: var(--space-6); border-top: 1px solid rgb(230 194 122 / 0.35); }
+.sadaqa-en { margin: var(--space-4) 0 0; font-family: var(--font-text); font-size: 1rem; line-height: 1.6; }
 
 .jump { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-3); }
 .jump a { display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0 var(--space-3); background: var(--paper); color: var(--ink); text-decoration: none; box-shadow: 1px 2px 3px rgb(12 5 1 / 0.5); }
@@ -136,6 +155,9 @@
   .cup { left: 7%; top: 79%; width: 12%; }
   .map { left: 74%; top: 32%; width: 25%; }
   .cards { left: 70%; top: 66%; width: 23%; }
+  .lantern { left: 56%; top: 66%; width: 13%; }
+  .lantern svg { width: 74%; }
+  .no-writing .lantern { left: 80%; top: 74%; }
   .no-writing .cards { left: 38%; top: 63%; width: 25%; }
   .no-writing .map { top: 40%; }
   .board { margin-top: var(--space-8); padding: var(--space-6); }
